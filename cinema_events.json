@@ -1,1040 +1,5 @@
 [
   {
-    "id": "c44956231dbd335b858f",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T10:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4bae8a59c0364012c863",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "2758c4302685900caf89",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ee8d8d4911537b5cbd46",
-    "title": "Il faut brûler Maman",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a070b6a9b4a28cb2ddc3",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f8438a647b06a19f72de",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "636fa710207c7be823b8",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4de46eddcd6735ff3027",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0263394bbb5928dc1490",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "17ae2a7b9aa323bb5f44",
-    "title": "Scrooge",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T11:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "9b4ac46c1cd98a9ad135",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T13:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "93dced1c0346930179ad",
-    "title": "Gabin",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T13:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a6e97bc96a535a26bb00",
-    "title": "Il faut brûler Maman",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T13:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "fc550c5afecf52b76591",
-    "title": "L'Age d'or",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T13:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/l-age-d-or-sur-fond-d-images-d-archives-une-fresque-romanesque-a-la-fois-portee-et-entravee-par-son-procede_cri-7046791.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "35559b9e55bea4ea3efd",
-    "title": "L'Affaire Marie-Claire",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/l-affaire-marie-claire-au-c-ur-du-combat-feministe-de-gisele-halimi-pour-la-legalisation-de-l-ivg_cri-7046677.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "51c884f8604f0f9a3c6c",
-    "title": "Les Misérables",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/les-miserables-le-classique-de-victor-hugo-rajeuni-seduit-a-moitie_cri-7046340.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "1f9c650c9109484f15b1",
-    "title": "Scrooge",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7175c367e36c7c639ffe",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "df4c15687b8ad8c23177",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "39a53792855e9d1aa44e",
-    "title": "Gruffalo, de père en fils",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T13:50:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/",
-    "source": "Télérama"
-  },
-  {
-    "id": "cd2394c917dbb02188aa",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0dc4f543223757c54f24",
-    "title": "Forty Love",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/forty-love-de-pierre-ange-carlotti-pseudo-subversive-une-valse-romantico-macabre-qui-ne-monte-pas-au-filet_cri-7047037.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4ff99b99f94b051ceac8",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "af16c21585a97b3f6c8c",
-    "title": "Karma",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/karma-de-guillaume-canet-marion-cotillard-fait-du-mieux-qu-elle-peut-dans-ce-huis-clos-sinistre_cri-7046448.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ec5755504530fe4d3003",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0385365ef1f52bd20a64",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c9cbda335eac0a9d0907",
-    "title": "Un bon patron",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/un-bon-patron-une-comedie-made-in-france-avec-didier-bourdon-qui-fait-bien-le-job_cri-7046665.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e28433f20450a883ac42",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6c5f47317e0dba46424e",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "95e55f38b60498310e44",
-    "title": "Il faut brûler Maman",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "02d07e73ac660f5a3591",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e40dfd97514a7f470523",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "aabd91988186300a6ff6",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d0477099aa72ecd45499",
-    "title": "Scrooge",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "af2b4b7f50205d390129",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T14:01:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a0a20d158dbd9041ebbb",
-    "title": "L'Affaire Marie-Claire",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T15:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/l-affaire-marie-claire-au-c-ur-du-combat-feministe-de-gisele-halimi-pour-la-legalisation-de-l-ivg_cri-7046677.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b0647ab0107146036db3",
-    "title": "Merci d'être venu",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T15:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/merci-d-etre-venu-l-espiegle-testament-video-d-alain-cavalier_cri-7046995.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "2cc200775daa5f1af950",
-    "title": "Le Noël d'Ernest et Célestine",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T15:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/film-pour-enfant-avec-le-noel-d-ernest-et-celestine-le-retour-de-l-ours-ronchon-et-de-la-souris-mutine_cri-7046993.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0d50fbdad77eb0ed1964",
-    "title": "Paper Tiger",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T15:20:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c6f8f69288da570b8ce3",
-    "title": "Les braves (Coward)",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T15:30:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/les-braves-de-lukas-dhont-un-amour-en-pleine-guerre-loin-des-cliches-de-la-virilite_cri-7046895.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7d61a2e750f3a39ae61d",
-    "title": "Peking Opera Blues (version restaurée)",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T15:45:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/",
-    "source": "Télérama"
-  },
-  {
-    "id": "6562f371a1998e44fbb4",
-    "title": "Il faut brûler Maman",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T15:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "93af0402f2731de87f5f",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T15:50:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "26bf5ba625c3fc044ef7",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "efa591ae4bd8b604958c",
-    "title": "Malika",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/malika-de-mounia-meddour-un-film-trop-convenu-sur-le-destin-exceptionnel-de-la-diva-des-cites_cri-7046888.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c16241835acf7f4ebc5e",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "35bea6328f127bd22af9",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7093d950f7c98d429472",
-    "title": "15/18",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/15-18-cedric-kahn-reussit-un-huis-clos-debordant-de-vie-au-plus-pres-de-jeunes-patients_cri-7046793.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e20e4594d1362d9efd1c",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "cd57ee9c8ec3768a9852",
-    "title": "Forty Love",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/forty-love-de-pierre-ange-carlotti-pseudo-subversive-une-valse-romantico-macabre-qui-ne-monte-pas-au-filet_cri-7047037.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "994455dd3e0ca67f1fe5",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "750a0cf6c77e4e923856",
-    "title": "Scrooge",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "97475a1acc9a6cccdbee",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f9eaa752ccf005c3ed3d",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "486b76c17574792c1e97",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c74ce049ad367d831386",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "1e546d9f07add8ed79f1",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7cef79ee2081e158d747",
-    "title": "Un bon petit soldat",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T16:40:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "eca1f84d9faa2c56d80b",
-    "title": "La libertad doble",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T16:40:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/la-libertad-doble-du-cinema-brut-et-precieux_cri-7046989.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "9bc44bab63acf88767e9",
-    "title": "Karma",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T17:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/karma-de-guillaume-canet-marion-cotillard-fait-du-mieux-qu-elle-peut-dans-ce-huis-clos-sinistre_cri-7046448.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "061fb3c75b60d7d8f978",
-    "title": "Congo Boy",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T17:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "5bc3e05a65431af58037",
-    "title": "Les Misérables",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T17:10:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/les-miserables-le-classique-de-victor-hugo-rajeuni-seduit-a-moitie_cri-7046340.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "dd696a2cfe39e2020261",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T17:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ced8d7e988e3e7135a97",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T17:30:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "45f27cc8c78623f220cf",
-    "title": "Il faut brûler Maman",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T17:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "851698a166b07d59c3cd",
-    "title": "Wild Horse Nine",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T17:40:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/wild-horse-nine-john-malkovich-et-sam-rockwell-impayables-dans-cette-tragicomedie-brillante_cri-7046679.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3bea5ce35e478bb9bbdf",
-    "title": "Casino",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T17:55:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/casino-magistral-film-noir-a-la-scorsese-1043_cri-7026868.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4e392397685bf97b1e59",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T17:55:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f29aff5533bb1cb555a9",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ea182018baa56fdaf16f",
-    "title": "Papa où t'es ?",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/papa-ou-t-es-le-road-movie-touchant-d-un-enfant-place-sur-les-traces-de-son-pere_cri-7046557.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "babdfa160ad5955994ba",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a2f1f30c6e626305067d",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "742aa97e9d9b51ef30e1",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "84efad790c4f3c0aff63",
-    "title": "Quand la mer monte... (version restaurée)",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/",
-    "source": "Télérama"
-  },
-  {
-    "id": "59eb2b872869eec5516b",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7cc7ff9f004fcdd84f71",
-    "title": "Forty Love",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/forty-love-de-pierre-ange-carlotti-pseudo-subversive-une-valse-romantico-macabre-qui-ne-monte-pas-au-filet_cri-7047037.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0e3d194ec14ad4bf194b",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7b576f4463490baf530c",
-    "title": "Scrooge",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T18:35:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "27727b472f554b9c5ce9",
-    "title": "Quelques mots d'amour",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T18:40:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/quelques-mots-d-amour-de-rudi-rosenberg-hafsia-herzi-formidable-dans-ce-film-plein-de-grace-sur-la-famille_cri-7046567.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "14d964393eb9a12a033f",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T18:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "83d0b39d28776764603d",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T19:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "40eaee91eda867f27240",
-    "title": "Demain je tombe amoureux",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T19:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "13f1236f9617be6e4067",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T19:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3e4dd930c1f22e63e0b5",
-    "title": "Il faut brûler Maman",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T19:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b9411c4cee600f87f85e",
-    "title": "Un bon petit soldat",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T19:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "51ccf1ad95bd74230c7b",
-    "title": "Il faut brûler Maman",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T19:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ba57d93ec778e72f9748",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T19:30:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ea77a43d44704589604d",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "703dcd4169ec404a2f58",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b3128e592240ab944d35",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "35ac6e2137183bd4b373",
-    "title": "Paper Tiger",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T20:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ab2e0341982249febca3",
-    "title": "Club Kid",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T20:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/club-kid-un-apprentissage-tendre-et-emouvant-de-la-paternite_cri-7046678.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "265342aebbd2c442deca",
-    "title": "Les braves (Coward)",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T20:10:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/les-braves-de-lukas-dhont-un-amour-en-pleine-guerre-loin-des-cliches-de-la-virilite_cri-7046895.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "253f8d905601cf34c223",
-    "title": "L'Affaire Marie-Claire",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/l-affaire-marie-claire-au-c-ur-du-combat-feministe-de-gisele-halimi-pour-la-legalisation-de-l-ivg_cri-7046677.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f46f190c823d360ae2b8",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "bfb2225c28c77f4092ac",
-    "title": "Karma",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/karma-de-guillaume-canet-marion-cotillard-fait-du-mieux-qu-elle-peut-dans-ce-huis-clos-sinistre_cri-7046448.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "91cf16a56b37d61a9288",
-    "title": "La Petite Vadrouille",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-la-petite-vadrouille-podalydes-mene-sa-barque-plein-de-malice-2422_cri-7033021.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "9a1607a833a8e7c06385",
-    "title": "Les Misérables",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/les-miserables-le-classique-de-victor-hugo-rajeuni-seduit-a-moitie_cri-7046340.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a124ae0b6b0e86d47387",
-    "title": "Ce qui nous mène à toi",
-    "cinema": "Méliès Saint-François",
-    "start": "2026-11-28T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/ce-qui-nous-mene-a-toi-de-khalil-cherti-un-film-sur-l-infecondite-qui-touche-au-c-ur_cri-7046792.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a869047ce8e40d086dd6",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f123b2504fdc64250845",
-    "title": "Forty Love",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/forty-love-de-pierre-ange-carlotti-pseudo-subversive-une-valse-romantico-macabre-qui-ne-monte-pas-au-filet_cri-7047037.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4e48badd14bbaee48d59",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "add1e94de8192854759a",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "300f3df9a71fd347aa01",
-    "title": "Congo Boy",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c2fefc7d75d05b940ffa",
-    "title": "Gabin",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-11-28T20:45:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0921b715fda5817780c1",
-    "title": "Godzilla Minus Zero",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T21:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/godzilla-minus-zero-oui-on-peut-faire-de-bons-films-avec-le-celebre-monstre-nippon_cri-7046673.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "466605eefb85dee45b14",
-    "title": "Karma",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/karma-de-guillaume-canet-marion-cotillard-fait-du-mieux-qu-elle-peut-dans-ce-huis-clos-sinistre_cri-7046448.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6eacdfcb2950b2f679b3",
-    "title": "Tombé du ciel",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-11-28T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/tombe-du-ciel-avec-josiane-balasko-et-jamel-debbouze-des-cliches-insupportables-a-la-pelle_cri-7045391.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "16b6d0bfc893d419e305",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d892b8bbe38e5bc87bd7",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "912b9a82def1f331c4ae",
-    "title": "Scrooge",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "76c88f6b244fe56af7ff",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "baef131aec7adcc9bd7a",
-    "title": "Clayface",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T21:50:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/clayface-de-james-watkins-un-film-aux-effets-speciaux-horrifiques-peu-ragoutants-mais-impressionnants_cri-7046463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "73a7ce8841ee6831925d",
-    "title": "Jupiter",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T22:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jupiter-d-alexandre-smia-une-audacieuse-geopolitique-fiction-a-l-elysee_cri-7046891.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e0870fcaabc9f62646d3",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-28T22:05:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
     "id": "e687f80699513f3ce5e3",
     "title": "Hunger Games : Lever de soleil sur la moisson",
     "cinema": "Mégarama Camion Rouge",
@@ -2349,6 +1314,15 @@
     "source": "Télérama"
   },
   {
+    "id": "19ae3b39b2a538fb7531",
+    "title": "Billie : à la croisée des mondes",
+    "cinema": "Mégarama Jean-Jaurès",
+    "start": "2026-11-30T14:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
+    "source": "Télérama"
+  },
+  {
     "id": "6b6502ad224038107c91",
     "title": "Demain je tombe amoureux",
     "cinema": "Mégarama Jean-Jaurès",
@@ -2400,24 +1374,6 @@
     "start": "2026-11-30T14:00:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4869c6dc92389c1748d6",
-    "title": "Scrooge",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-30T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6588b5c5b4b732e7a588",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-30T14:01:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
     "source": "Télérama"
   },
   {
@@ -2553,15 +1509,6 @@
     "start": "2026-11-30T16:15:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "70e3d9f70655f1aa5eb2",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-11-30T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
     "source": "Télérama"
   },
   {
@@ -3285,15 +2232,6 @@
     "source": "Télérama"
   },
   {
-    "id": "a3f96a8c053d490f2152",
-    "title": "Scrooge",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-01T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
     "id": "9aced583b0576b923707",
     "title": "Enfants de Palestine – Deux histoires de Cisjordanie",
     "cinema": "Méliès Saint-François",
@@ -3462,15 +2400,6 @@
     "start": "2026-12-01T16:15:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "def0d5af0180fb63cd58",
-    "title": "Moulin",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-01T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/moulin-de-laszlo-nemes-tout-en-sobriete-dans-la-tete-d-un-prisonnier-face-a-son-bourreau_cri-7046568.php",
     "source": "Télérama"
   },
   {
@@ -4014,6 +2943,42 @@
     "source": "Télérama"
   },
   {
+    "id": "c5cc7dea57d2e6d13776",
+    "title": "Congo Boy",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "ac872dc23fc4d16862c1",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "f1a7326e8c528b2a3e22",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "80d3d88a24f6dd8d32ab",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T14:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
     "id": "41e8cbbe7db80cd1f626",
     "title": "Gruffalo, de père en fils",
     "cinema": "Méliès Saint-François",
@@ -4032,12 +2997,39 @@
     "source": "Télérama"
   },
   {
+    "id": "8816d84f02b2d27c096e",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T15:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "6df1383cde9dbc066a02",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "d6e29827917d194b3daf",
     "title": "Le Noël d'Ernest et Célestine",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-02T15:10:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/film-pour-enfant-avec-le-noel-d-ernest-et-celestine-le-retour-de-l-ours-ronchon-et-de-la-souris-mutine_cri-7046993.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "93c565ec550ddfe00075",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T15:30:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
     "source": "Télérama"
   },
   {
@@ -4059,12 +3051,48 @@
     "source": "Télérama"
   },
   {
+    "id": "71ebc2dfd04abb9b9155",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T16:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "8f4df086c50131d6e968",
+    "title": "Il faut brûler Maman",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T16:40:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
+    "source": "Télérama"
+  },
+  {
     "id": "e7ee7eb32f2310203501",
     "title": "Les Braves",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-02T16:40:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/les-braves-de-lukas-dhont-un-amour-en-pleine-guerre-loin-des-cliches-de-la-virilite_cri-7046895.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "55dd1990c2f7a08e2177",
+    "title": "Gabin",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "fe3645d8000f0989ddcc",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T18:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
     "source": "Télérama"
   },
   {
@@ -4077,11 +3105,38 @@
     "source": "Télérama"
   },
   {
+    "id": "2ecfc03144bdde0b385b",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T18:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
     "id": "bec050f4e4ecd0ef8683",
     "title": "Peking Opera Blues (version restaurée)",
     "cinema": "Mégarama Camion Rouge",
     "start": "2026-12-02T18:30:00+01:00",
     "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "f55ef6060c2987b4bfea",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T18:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "877bf6b5cb3c58944f6a",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T19:00:00+01:00",
+    "version": "VF",
     "url": "https://www.telerama.fr/",
     "source": "Télérama"
   },
@@ -4095,12 +3150,84 @@
     "source": "Télérama"
   },
   {
+    "id": "3f02749a922c754514fa",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "aa31b19f99e1d9188a38",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T20:10:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "57dbc5ac756a8b91fd33",
+    "title": "Congo Boy",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T20:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "4ae8372c92f0e9cdc8be",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-02T21:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
     "id": "0162bab13708de219d8b",
     "title": "Ulya",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-02T21:00:00+01:00",
     "version": "VO",
     "url": "https://www.telerama.fr/cinema/ulya-une-championne-de-basket-racontee-dans-un-film-aux-partis-pris-artistiques_cri-7046890.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "c66e15c67e57a3957734",
+    "title": "Gabin",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "54624e675f9a0ab4202f",
+    "title": "Il faut brûler Maman",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "910f679a4abd04761850",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T13:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "eec546cebb7bcc2fd0e2",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T14:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
     "source": "Télérama"
   },
   {
@@ -4122,12 +3249,48 @@
     "source": "Télérama"
   },
   {
+    "id": "919f97e2f8dbe30617df",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "617778e9beb21a10c772",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "d83e47f94d3e8be64cfd",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T15:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
     "id": "afd6964ce582857ac7d7",
     "title": "Infernal Affairs",
     "cinema": "Mégarama Camion Rouge",
     "start": "2026-12-03T16:00:00+01:00",
     "version": "VO",
     "url": "https://www.telerama.fr/cinema/films/infernal-affairs,177909.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "e69538e04946d89a5bac",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T16:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
     "source": "Télérama"
   },
   {
@@ -4149,6 +3312,24 @@
     "source": "Télérama"
   },
   {
+    "id": "92ef55e0c0516b583da8",
+    "title": "Congo Boy",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "bd477cefe76ce06be17e",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T17:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "31d0fecd19f5cc936e10",
     "title": "Casino",
     "cinema": "Mégarama Camion Rouge",
@@ -4158,12 +3339,48 @@
     "source": "Télérama"
   },
   {
+    "id": "779f9f1767d52085066f",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T18:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "3e82519fc7b03f6cdc2b",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T18:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "c635078cf0f3b1ef2de8",
     "title": "Merci d'être venu",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-03T18:15:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/merci-d-etre-venu-l-espiegle-testament-video-d-alain-cavalier_cri-7046995.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "12a038df61c43db391f5",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T19:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "3adf7f9a694c14c20c54",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T19:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
     "source": "Télérama"
   },
   {
@@ -4194,6 +3411,78 @@
     "source": "Télérama"
   },
   {
+    "id": "4825c04cedbb049addfc",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "e7591fa212074b8e3673",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "f8747c9abd460fdda59d",
+    "title": "Wild Horse Nine",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T20:40:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/wild-horse-nine-john-malkovich-et-sam-rockwell-impayables-dans-cette-tragicomedie-brillante_cri-7046679.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "31b20bbc24ef1ef05c48",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-03T21:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "2d113ccc4bc186c9b685",
+    "title": "Congo Boy",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "5b749a4be6e434b3f1e1",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "fc044bcd80118fa9cdbb",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "843599ef5f35f87b2c27",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T14:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
     "id": "110ac18d2b71f3430e49",
     "title": "Merci d'être venu",
     "cinema": "Méliès Saint-François",
@@ -4203,12 +3492,39 @@
     "source": "Télérama"
   },
   {
+    "id": "9247f460866b4f83a93e",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T15:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "95099d9931020c58d1e8",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "372f8be3eb3ab75de536",
     "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-04T15:00:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/le-documentaire-fini-de-rire-une-autopsie-de-la-mise-au-pas-de-l-humour-politique_cri-7045966.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "b552be5a1d7b8ff1e33e",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T15:30:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
     "source": "Télérama"
   },
   {
@@ -4230,12 +3546,48 @@
     "source": "Télérama"
   },
   {
+    "id": "bea82e1805d4ff335340",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T16:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "9450de59204a9546d399",
+    "title": "Gabin",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "1c0bf2a6661282f6abf5",
+    "title": "Pride",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/films/pride,492052.php",
+    "source": "Télérama"
+  },
+  {
     "id": "4b542c02c89b7ae082bc",
     "title": "L'Impasse (Version restaurée)",
     "cinema": "Mégarama Camion Rouge",
     "start": "2026-12-04T17:55:00+01:00",
     "version": "VO",
     "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "82e33f029b876323c369",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T18:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
     "source": "Télérama"
   },
   {
@@ -4248,6 +3600,24 @@
     "source": "Télérama"
   },
   {
+    "id": "5d5ef1fbb3dc71dc61e4",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T18:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "b1328978823c86093544",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T19:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "44ba504d414fc5dc7c0c",
     "title": "L'espoir (version restaurée)",
     "cinema": "Méliès Saint-François",
@@ -4257,12 +3627,39 @@
     "source": "Télérama"
   },
   {
+    "id": "8efe70eb5d4831813851",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T19:20:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
     "id": "f6293cb8ef3de4dd3085",
     "title": "Les Braves",
     "cinema": "Méliès Saint-François",
     "start": "2026-12-04T20:00:00+01:00",
     "version": "VF",
     "url": "https://www.telerama.fr/cinema/les-braves-de-lukas-dhont-un-amour-en-pleine-guerre-loin-des-cliches-de-la-virilite_cri-7046895.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "b87d342d4685f427acaf",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "a61010c3217861f9c300",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T20:10:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
     "source": "Télérama"
   },
   {
@@ -4280,6 +3677,267 @@
     "cinema": "Mégarama Jean-Jaurès",
     "start": "2026-12-04T21:00:00+01:00",
     "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "e71a4f05f16fce30150c",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-04T21:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "6d39940b2f255e973b67",
+    "title": "Gabin",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/gabin-un-documentaire-empathique-et-bouleversant-dans-la-ruralite-du-pas-de-calais_cri-7046894.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "32761e615dbaf46f5f98",
+    "title": "Il faut brûler Maman",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T13:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/il-faut-bruler-maman-un-dupontel-plus-rose-que-noir-et-au-super-casting_cri-7046790.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "6fba8195962207b557a3",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T13:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "893de605bac69bd3f161",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T14:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "1e56848ee82096b28457",
+    "title": "L'Amérique des autres (version restaurée)",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T14:05:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/l-amerique-des-autres-une-chronique-new-yorkaise-fantaisiste-et-tendre-sur-l-exil-a-redecouvrir-en-salles_cri-7046726.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "e0f08426b91fcdaaca58",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "043812afc97cfab5a073",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "cb896109c47108f59b6b",
+    "title": "Gruffalo, de père en fils",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T15:05:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "f571df2d0e7b62574326",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T15:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "663781f3b7f987dbdf98",
+    "title": "Peking Opera Blues (version restaurée)",
+    "cinema": "Mégarama Camion Rouge",
+    "start": "2026-12-05T15:45:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "3ad5908b6432304fd75c",
+    "title": "Le Noël d'Ernest et Célestine",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T16:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/film-pour-enfant-avec-le-noel-d-ernest-et-celestine-le-retour-de-l-ours-ronchon-et-de-la-souris-mutine_cri-7046993.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "36cef9e540181a96f208",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T16:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "cc36ef7c3d66fac57233",
+    "title": "Ulya",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T16:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/ulya-une-championne-de-basket-racontee-dans-un-film-aux-partis-pris-artistiques_cri-7046890.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "66e8b8f14dcbfc747ccc",
+    "title": "Congo Boy",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/congo-boy-une-histoire-par-essence-dramatique-mais-qui-jamais-ne-cede-au-miserabilisme_cri-7046996.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "1f098dac7265bb3ac476",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T17:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "21029ae0d9278772ebca",
+    "title": "1984",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T17:45:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/films/1984,8063.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "9c8d8a0d9386b8307f27",
+    "title": "Casino",
+    "cinema": "Mégarama Camion Rouge",
+    "start": "2026-12-05T17:55:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/casino-magistral-film-noir-a-la-scorsese-1043_cri-7026868.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "55e3382a3698fe12420b",
+    "title": "Samson et Dalila (Metropolitan Opera)",
+    "cinema": "Mégarama Jean-Jaurès",
+    "start": "2026-12-05T17:55:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "e1417cbfca177c1f9210",
+    "title": "Un peu avant minuit",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T18:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "988a5088ee53d803cbd1",
+    "title": "Demain je tombe amoureux",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T18:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/demain-je-tombe-amoureux-de-martin-provost-meme-dans-un-role-taille-pour-lui-fabrice-luchini-nous-surprend-encore_cri-7046994.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "f058d84c8bf9dc4119e3",
+    "title": "Merci d'être venu",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T18:10:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/merci-d-etre-venu-l-espiegle-testament-video-d-alain-cavalier_cri-7046995.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "ab0d50fa8d0a542a8393",
+    "title": "Fatherland",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T19:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "f92af60dbb42771a28c0",
+    "title": "Un bon petit soldat",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T19:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/un-bon-petit-soldat-stephane-brize-poursuit-sa-critique-du-profit-a-tout-prix-dans-un-drame-habile_cri-7046998.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "ab09f14923bec823252c",
+    "title": "Les Braves",
+    "cinema": "Méliès Saint-François",
+    "start": "2026-12-05T20:05:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/les-braves-de-lukas-dhont-un-amour-en-pleine-guerre-loin-des-cliches-de-la-virilite_cri-7046895.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "87ca381eb0c21c8d4cf8",
+    "title": "Les Horizons disparus",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "14c2614841c5db2d6cde",
+    "title": "Paper Tiger",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T20:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "ad690fbaad095d91c55e",
+    "title": "Wild Horse Nine",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T20:40:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/wild-horse-nine-john-malkovich-et-sam-rockwell-impayables-dans-cette-tragicomedie-brillante_cri-7046679.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "f78e99360a78200d691f",
+    "title": "Du fioul dans les artères",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2026-12-05T21:00:00+01:00",
+    "version": "VF",
     "url": "https://www.telerama.fr/",
     "source": "Télérama"
   }
