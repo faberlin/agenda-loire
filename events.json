@@ -456,17 +456,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "22cdd71279752a9651ea",
-    "title": "Tarentaize-Beaubrun-Couriot : des vies et des plans",
-    "start": "2026-11-10T10:00:00+01:00",
-    "venue": "Médiathèques Sainté",
-    "city": "Saint-Étienne",
-    "category": "Littérature",
-    "description": "Tarentaize-Beaubrun-Couriot : des vies et des... Patrimoine Du 10/11/2026 10:00 au 28/11/2026 18:30 Catégorie Exposition Localisation Tarentaize Dans la perspective de leur installation dans l'immeuble Loubet, autour d'un projet culturel commun, les Archives municipales et la Cinémathèque ont accueilli en résidence deux artistes : Clémence Culic, réalisatrice sonore vidéaste, et Benoît ...",
-    "url": "https://mediatheques.saint-etienne.fr/Default/doc/CALENDAR/2405/tarentaize-beaubrun-couriot-des-vies-et-des-plans",
-    "source": "Médiathèques Sainté"
-  },
-  {
     "id": "d13a90bebabcea1dce4b",
     "title": "Asil – Théâtre d’impro",
     "start": "2026-11-12T20:00:00+01:00",
@@ -628,50 +617,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "026a3349170955829e9a",
-    "title": "JULIE CONTI",
-    "start": "2026-11-27T20:30:00+01:00",
-    "venue": "Les 3 Ducs",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.lestroisducs.fr/artiste/julie-conti",
-    "source": "Les 3 Ducs"
-  },
-  {
-    "id": "86853f71cfeb54de991c",
-    "title": "[ Atelier ] Nos maux en mots [ Résister à 360° ]",
-    "start": "2026-11-28T14:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/802056-atelier-nos-maux-en-mots-resister-a-360deg",
-    "source": "Théâtre Le Verso"
-  },
-  {
-    "id": "2b8703c061d85019465f",
-    "title": "Léa Crevon dans “Tombée du Nid” à Saint-Étienne",
-    "start": "2026-11-28T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a03801-8c23-7dc9-8b40-90b7be09c73d",
-    "source": "Agenda Culturel"
-  },
-  {
-    "id": "3fa7491ca5bde28311c2",
-    "title": "Jules Regard & Vincent Forestier",
-    "start": "2026-11-28T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jules-regard-vincent-forestier/",
-    "source": "Le Solar"
-  },
-  {
     "id": "6cedfbe587d371566ae6",
     "title": "Mélange 2 temps - Festimômes",
     "start": "2026-11-29T11:00:00+01:00",
@@ -713,6 +658,17 @@
     "category": "Théâtre",
     "description": "",
     "url": "/favori/garder?event=01a1363a-2401-73f3-8634-6486249ec90b",
+    "source": "Agenda Culturel"
+  },
+  {
+    "id": "845341483913971ddcc2",
+    "title": "La ballade des Matrus à Saint-Étienne",
+    "start": "2026-11-29T20:00:00+01:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a1363a-23b4-7f8b-a211-d5570e864a2f",
     "source": "Agenda Culturel"
   },
   {
@@ -824,6 +780,17 @@
     "description": "",
     "url": "https://choktheatre.com/involution/",
     "source": "Chok Théâtre"
+  },
+  {
+    "id": "481a3c6840798c337305",
+    "title": "Hinde, Fille Unique à Saint-Étienne",
+    "start": "2026-12-04T20:00:00+01:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=019ed91b-eeb9-7e36-96e8-1a2c1483b2eb",
+    "source": "Agenda Culturel"
   },
   {
     "id": "e1ec8e27c9b48bd03d2c",
@@ -3760,17 +3727,6 @@
     "description": "",
     "url": "https://www.le-fil.com/evenement/yann-guillarme/",
     "source": "Le Fil"
-  },
-  {
-    "id": "e46048db5ed55272ad83",
-    "title": "Gaga de Saint-Étienne",
-    "start": "2027-06-06T20:00:00+02:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a068de-2ce3-776b-aaa5-5db1ce5e40a0",
-    "source": "Agenda Culturel"
   },
   {
     "id": "f7de1cf7e3148209e116",
