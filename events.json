@@ -628,17 +628,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "e1b5dd514fee68f50ea6",
-    "title": "Jam Session",
-    "start": "2026-11-30T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jam-session-134/",
-    "source": "Le Solar"
-  },
-  {
     "id": "8a0bf477cc153fa6bff6",
     "title": "Statut et fiscalité des artistes Avec Ludivine Ducrot, directrice du fil",
     "start": "2026-12-01T19:00:00+01:00",
@@ -650,8 +639,8 @@
     "source": "Le Fil"
   },
   {
-    "id": "ead3e52e4f7a5891801f",
-    "title": "Aube rouge, tentative de mémoire commune [ Résister à 360° ] Du",
+    "id": "56ed9e30ceaa9a40d259",
+    "title": "Complet sur Internet Aube rouge, tentative de mémoire commune [ Résister à 360° ] Du",
     "start": "2026-12-02T20:00:00+01:00",
     "venue": "Théâtre Le Verso",
     "city": "Saint-Étienne",
@@ -694,8 +683,8 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "c4e2d847bf6285cb3421",
-    "title": "Amandine Lourdel",
+    "id": "9500530fe1498d0f539b",
+    "title": "Amandine Lourdel + Fisto",
     "start": "2026-12-03T20:30:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -780,17 +769,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/sebastian-marx",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "2a45f168d9c22a78913f",
-    "title": "[ Atelier ] Les oublié.e.s de la Photo [ Résister à 360° ]",
-    "start": "2026-12-05T14:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/802084-atelier-les-oublie-e-s-de-la-photo-resister-a-360deg",
-    "source": "Théâtre Le Verso"
   },
   {
     "id": "1ff2356dc293fb9231cc",
@@ -2552,17 +2530,6 @@
     "source": "ArcomiK"
   },
   {
-    "id": "2186eb6fe3e3b714cc4e",
-    "title": "Nina Azoulai",
-    "start": "2027-02-23T20:30:00+01:00",
-    "venue": "L’imprimerie Théâtre",
-    "city": "Rive de Gier",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.arcomik.com/event/nina-azoulai/",
-    "source": "ArcomiK"
-  },
-  {
     "id": "4ff97194878549dacb07",
     "title": "Pablo Mira",
     "start": "2027-02-24T20:00:00+01:00",
@@ -2610,7 +2577,7 @@
     "id": "7f43d66d8e3313daf3e9",
     "title": "Jessé",
     "start": "2027-02-25T20:00:00+01:00",
-    "venue": "La Comédie",
+    "venue": "La Comédie de Saint-Etienne",
     "city": "Saint-Etienne",
     "category": "Humour",
     "description": "",
@@ -2687,7 +2654,7 @@
     "id": "7840980babc06ef9d1a7",
     "title": "Arnaud Demanche",
     "start": "2027-02-26T20:30:00+01:00",
-    "venue": "La Comédie",
+    "venue": "La Comédie de Saint-Etienne",
     "city": "Saint-Etienne",
     "category": "Humour",
     "description": "",
@@ -2753,7 +2720,7 @@
     "id": "cb1f2638cf00a5551af3",
     "title": "Alex Vizorek",
     "start": "2027-02-27T20:30:00+01:00",
-    "venue": "La Comédie",
+    "venue": "La Comédie de Saint-Etienne",
     "city": "Saint-Etienne",
     "category": "Humour",
     "description": "",
@@ -3741,6 +3708,17 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/802350-atelier-le-theatre-cest-pour-de-vrai-mais-pour-de-faux-ou-linverse-peu-importe-jouer-a-360deg",
     "source": "Théâtre Le Verso"
+  },
+  {
+    "id": "475cdb312e148e1a3cc0",
+    "title": "Théo Charaf",
+    "start": "2027-04-10T20:30:00+02:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/theo-charaf/",
+    "source": "Le Fil"
   },
   {
     "id": "fb7a96acf05cc9de72ba",
