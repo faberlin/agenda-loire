@@ -628,17 +628,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "8a0bf477cc153fa6bff6",
-    "title": "Statut et fiscalité des artistes Avec Ludivine Ducrot, directrice du fil",
-    "start": "2026-12-01T19:00:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/statut-et-fiscalite-des-artistes/",
-    "source": "Le Fil"
-  },
-  {
     "id": "56ed9e30ceaa9a40d259",
     "title": "Complet sur Internet Aube rouge, tentative de mémoire commune [ Résister à 360° ] Du",
     "start": "2026-12-02T20:00:00+01:00",
@@ -1844,8 +1833,8 @@
     "source": "Le Fil"
   },
   {
-    "id": "917bfa908898b425a8b8",
-    "title": "BIGFLO & OLI Karma tour",
+    "id": "8754a3b9bbe1877a9367",
+    "title": "Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté BIGFLO & OLI Karma tour",
     "start": "2027-01-28T20:30:00+01:00",
     "venue": "Zénith de Saint-Étienne",
     "city": "Saint-Étienne",
@@ -4398,6 +4387,17 @@
     "source": "Zénith Sainté"
   },
   {
+    "id": "fb9f6f80a9e4ae548af7",
+    "title": "BIGFLO & OLI Karma tour",
+    "start": "2027-10-29T20:00:00+02:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/bigflo-oli-2/",
+    "source": "Zénith Sainté"
+  },
+  {
     "id": "a12acedd7da07506135b",
     "title": "ESTHER ABRAMI",
     "start": "2027-11-06T20:30:00+01:00",
@@ -4483,6 +4483,17 @@
     "category": "Concerts",
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/hoshi-2027/",
+    "source": "Zénith Sainté"
+  },
+  {
+    "id": "a4da6e51c90fda4252cd",
+    "title": "YANNS Phénoménal Re-Tour",
+    "start": "2027-11-28T17:00:00+01:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/yanns/",
     "source": "Zénith Sainté"
   },
   {
