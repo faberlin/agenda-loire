@@ -628,28 +628,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "56ed9e30ceaa9a40d259",
-    "title": "Complet sur Internet Aube rouge, tentative de mémoire commune [ Résister à 360° ] Du",
-    "start": "2026-12-02T20:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/802098-aube-rouge-tentative-de-memoire-commune-resister-a-360deg",
-    "source": "Théâtre Le Verso"
-  },
-  {
-    "id": "9532a255cc2d6e559391",
-    "title": "Complet sur Internet Visite des Archives. municipales de St-Étienne",
-    "start": "2026-12-03T17:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/820204-visite-des-archives-municipales-de-st-etienne",
-    "source": "Théâtre Le Verso"
-  },
-  {
     "id": "d2f6109e59b5aa991015",
     "title": "Involution, du moi, par moi et pour moi",
     "start": "2026-12-03T20:00:00+01:00",
@@ -659,6 +637,17 @@
     "description": "",
     "url": "https://choktheatre.com/involution/",
     "source": "Chok Théâtre"
+  },
+  {
+    "id": "b5f39e9f0435ba2af362",
+    "title": "Complet sur Internet Aube rouge, tentative de mémoire commune [ Résister à 360° ]",
+    "start": "2026-12-03T20:00:00+01:00",
+    "venue": "Théâtre Le Verso",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://billetterie-leverso.mapado.com/event/802098-aube-rouge-tentative-de-memoire-commune-resister-a-360deg",
+    "source": "Théâtre Le Verso"
   },
   {
     "id": "b250497e73d423c929f7",
@@ -897,17 +886,6 @@
     "source": "La Comète"
   },
   {
-    "id": "30dda9dde497904c2db3",
-    "title": "LA PETITE FILLE QUI VOULAIT SAUVER L’AMOUR",
-    "start": "2026-12-09T15:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/la-petite-fille-qui-voulait-sauver-lamour/",
-    "source": "La Ricane"
-  },
-  {
     "id": "a35c8d5bec0bf50a4514",
     "title": "Kósmos ! Canticum Novum",
     "start": "2026-12-09T20:00:00+01:00",
@@ -1017,8 +995,8 @@
     "source": "Salle Aristide Briand"
   },
   {
-    "id": "cab323ee103a87a3e648",
-    "title": "Guadal Tejaz + 111",
+    "id": "d6d3a75f587dbfa426cf",
+    "title": "ANNULÉ /// Guadal Tejaz + 111",
     "start": "2026-12-11T20:30:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -1554,14 +1532,14 @@
     "source": "Le Fil"
   },
   {
-    "id": "80264ee418c7b945a38a",
-    "title": "ILYES DJADEL",
+    "id": "91a7dd737371d0bda9c7",
+    "title": "ILYES DJADEL - COMPLET",
     "start": "2027-01-21T20:30:00+01:00",
     "venue": "Le Panassa",
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://lacomete.saint-etienne.fr/evenements/ilyes-djadel/",
+    "url": "https://lacomete.saint-etienne.fr/evenements/ilyes-djadel-complet/",
     "source": "La Comète"
   },
   {
@@ -4495,24 +4473,6 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/yanns/",
     "source": "Zénith Sainté"
-  },
-  {
-    "id": "ff37e21e963446c112e9",
-    "title": "Écorces, polar forestier",
-    "start": "2027-12-01T20:00:00+01:00",
-    "end": "2027-12-03T20:00:00+01:00",
-    "sessions": [
-      "2027-12-01T20:00:00+01:00",
-      "2027-12-02T20:00:00+01:00",
-      "2027-12-03T20:00:00+01:00"
-    ],
-    "session_count": 3,
-    "venue": "La Comédie",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://www.lacomedie.fr/programmation/la-saison-26-27/coproduction/ecorces-polar-forestier",
-    "source": "Comédie Sainté"
   },
   {
     "id": "2e554a7662cc6a271565",
