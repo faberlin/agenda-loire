@@ -512,17 +512,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "92402bef4ff5a2617bfa",
-    "title": "Disparitions sur scène",
-    "start": "2026-11-20T20:00:00+01:00",
-    "venue": "Chok Théâtre",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://choktheatre.com/disparitions-sur-scene/",
-    "source": "Chok Théâtre"
-  },
-  {
     "id": "959ae77aa611d28e18dd",
     "title": "Tact ou l’amour du travail",
     "start": "2026-11-20T20:00:00+01:00",
@@ -639,17 +628,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "b5f39e9f0435ba2af362",
-    "title": "Complet sur Internet Aube rouge, tentative de mémoire commune [ Résister à 360° ]",
-    "start": "2026-12-03T20:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/802098-aube-rouge-tentative-de-memoire-commune-resister-a-360deg",
-    "source": "Théâtre Le Verso"
-  },
-  {
     "id": "b250497e73d423c929f7",
     "title": "Henry LEMAIRE",
     "start": "2026-12-03T20:00:00+01:00",
@@ -661,39 +639,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "9500530fe1498d0f539b",
-    "title": "Amandine Lourdel + Fisto",
-    "start": "2026-12-03T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/amandine-lourdel/",
-    "source": "Le Fil"
-  },
-  {
-    "id": "f97089661edad871fcd2",
-    "title": "GAGA FIGHT",
-    "start": "2026-12-03T20:30:00+01:00",
-    "venue": "Les 3 Ducs",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.lestroisducs.fr/artiste/gaga-fight-24",
-    "source": "Les 3 Ducs"
-  },
-  {
-    "id": "233ce6cd92a31b57705d",
-    "title": "Théâtre musical - les virtuoses",
-    "start": "2026-12-04T19:00:00+01:00",
-    "venue": "Salle Aristide Briand",
-    "city": "Saint-Chamond",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://saint-chamond.fr/events/theatre-musical-les-virtuoses/",
-    "source": "Salle Aristide Briand"
-  },
-  {
     "id": "6f50820e78565dc2e5cd",
     "title": "Involution, du moi, par moi et pour moi",
     "start": "2026-12-04T20:00:00+01:00",
@@ -703,28 +648,6 @@
     "description": "",
     "url": "https://choktheatre.com/involution/",
     "source": "Chok Théâtre"
-  },
-  {
-    "id": "e1ec8e27c9b48bd03d2c",
-    "title": "Tempête Sonore #3 Hurakan + Dukkha + KamiKrazy",
-    "start": "2026-12-04T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/tempete-sonore-3/",
-    "source": "Le Fil"
-  },
-  {
-    "id": "d0ff2815e5dbbbb97c7a",
-    "title": "Quartet Crescent",
-    "start": "2026-12-04T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/quartet-crescent/",
-    "source": "Le Solar"
   },
   {
     "id": "e3be17536422a386d6f8",
@@ -796,6 +719,17 @@
     "description": "",
     "url": "https://le-solar.fr/evenement/louis-mezzasoma/",
     "source": "Le Solar"
+  },
+  {
+    "id": "85a14ce1d09148dee04b",
+    "title": "Disparitions sur scène",
+    "start": "2026-12-05T20:00:00+01:00",
+    "venue": "Chok Théâtre",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://choktheatre.com/disparitions-sur-scene/",
+    "source": "Chok Théâtre"
   },
   {
     "id": "d66cc8ad2beae5fc2e38",
@@ -1521,8 +1455,8 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "a4e0854f164ad2eab287",
-    "title": "MPL",
+    "id": "37407a81a355d881156f",
+    "title": "MPL + Lisa Claudie",
     "start": "2027-01-21T20:30:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -2200,8 +2134,8 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "c90b0f5fc252ac8bf249",
-    "title": "La P’tite Fumée",
+    "id": "7b2e9a09c03235f50685",
+    "title": "La P’tite Fumée + CT-84",
     "start": "2027-02-12T20:30:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -4637,6 +4571,17 @@
     "category": "Concerts",
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/goldmen-2028/",
+    "source": "Zénith Sainté"
+  },
+  {
+    "id": "421a185d2c0f96634201",
+    "title": "Irish Celtic Heritage",
+    "start": "2028-03-25T20:00:00+01:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/irish-celtic/",
     "source": "Zénith Sainté"
   }
 ]
