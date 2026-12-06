@@ -661,28 +661,6 @@
     "source": " Salles Chambon-Feugerolles"
   },
   {
-    "id": "8c5d1a1dd2fe4f7ee6c7",
-    "title": "SEBASTIAN MARX",
-    "start": "2026-12-04T20:30:00+01:00",
-    "venue": "Les 3 Ducs",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.lestroisducs.fr/artiste/sebastian-marx",
-    "source": "Les 3 Ducs"
-  },
-  {
-    "id": "1ff2356dc293fb9231cc",
-    "title": "BALLETS ET LEGENDES DE TAHITI",
-    "start": "2026-12-05T15:00:00+01:00",
-    "venue": "Le Panassa",
-    "city": "Saint-Étienne",
-    "category": "Opéra-Danse",
-    "description": "",
-    "url": "https://lacomete.saint-etienne.fr/evenements/ballets-et-legendes-de-tahiti/",
-    "source": "La Comète"
-  },
-  {
     "id": "3e4a83c83e5a60caa6aa",
     "title": "DUB INC",
     "start": "2026-12-05T20:00:00+01:00",
@@ -708,17 +686,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-danse/notte-morricone/s-907/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "d7a1c059fc9e4b582f3e",
-    "title": "Louis Mezzasoma",
-    "start": "2026-12-05T20:00:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/louis-mezzasoma/",
-    "source": "Le Solar"
   },
   {
     "id": "85a14ce1d09148dee04b",
@@ -763,17 +730,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/hugues-lavigne",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "d7dcaf73b0f81b9e6d1b",
-    "title": "GRAND BAL DE LA SAINTE BARBE Barbeuk Crew + DJ Kitsch Loren",
-    "start": "2026-12-05T23:00:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/grand-bal-de-la-sainte-barbe-3/",
-    "source": "Le Fil"
   },
   {
     "id": "933183aa7980f22fbac5",
