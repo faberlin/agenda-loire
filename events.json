@@ -22,23 +22,12 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "5476db2ad6d7687df76e",
-    "title": "Use tab to navigate through the menu items.",
-    "start": "2026-09-10T20:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "e84b3029c8decb8edd0b",
     "title": "St-Germain-des-Prés",
     "start": "2026-09-10T20:00:00+02:00",
     "venue": "Théâtre de Poche des Brankignols",
     "city": "Saint-Étienne",
-    "category": "Opéra-Danse",
+    "category": "Concerts",
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
@@ -66,17 +55,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "18837ff5e715c2ebc766",
-    "title": "ANAÏS",
-    "start": "2026-09-13T15:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Opéra-Danse",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "7daa560891677fde3c5b",
     "title": "Mon plaisir est stéphanois 2026",
     "start": "2026-09-13T16:30:00+02:00",
@@ -99,28 +77,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "d6ea8caf77c83432ec13",
-    "title": "TROTWOOD",
-    "start": "2026-09-19T20:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "a150de45c1a0b994b7d2",
-    "title": "​",
-    "start": "2026-09-20T15:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "8f7601f03526cf75520d",
     "title": "Lancement saison 2026-2027 → acte 1",
     "start": "2026-09-20T17:00:00+02:00",
@@ -141,17 +97,6 @@
     "description": "",
     "url": "https://choktheatre.com/scene-ouverte-coup-de-lune-2/",
     "source": "Chok Théâtre"
-  },
-  {
-    "id": "8f147196649487c95c2e",
-    "title": "MARTINE",
-    "start": "2026-09-27T15:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "3c32ec605b50f1285609",
@@ -242,28 +187,6 @@
     "source": " Salles Chambon-Feugerolles"
   },
   {
-    "id": "4bb3eb78ca9b06e9ebac",
-    "title": "TROTWOOD",
-    "start": "2026-10-10T20:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "558d45f7607bfc4ec72d",
-    "title": "RENATA",
-    "start": "2026-10-11T15:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "bd7717c4be74e33b795e",
     "title": "Homo Lunaticus ou le jardin de Lune",
     "start": "2026-10-14T16:00:00+02:00",
@@ -300,17 +223,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-danse/don-quichotte/s-906/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "dafcadc9e0ddf1844381",
-    "title": "JAZZ FOREZ’VER",
-    "start": "2026-10-15T20:00:00+02:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "1f83e49cbbf55aff8060",
@@ -423,17 +335,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "bb9f22e4ddb2d25e7093",
-    "title": "Orchestre Séneçon",
-    "start": "2026-11-05T20:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "6d9a7653b2b017171d7b",
     "title": "Rodrigue",
     "start": "2026-11-07T20:30:00+01:00",
@@ -483,17 +384,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-lyrique/carmen/s-922/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "b3a91f5f9e42f78bb2ff",
-    "title": "TARKEADA",
-    "start": "2026-11-15T15:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "bc7a9be1bbf5c413042b",
@@ -628,17 +518,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "b250497e73d423c929f7",
-    "title": "Henry LEMAIRE",
-    "start": "2026-12-03T20:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "6f50820e78565dc2e5cd",
     "title": "Involution, du moi, par moi et pour moi",
     "start": "2026-12-04T20:00:00+01:00",
@@ -659,17 +538,6 @@
     "description": "",
     "url": "https://lechambon.fr/culture/",
     "source": " Salles Chambon-Feugerolles"
-  },
-  {
-    "id": "3e4a83c83e5a60caa6aa",
-    "title": "DUB INC",
-    "start": "2026-12-05T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/dub-inc/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "5b53bbe246b94afa62a6",
@@ -699,17 +567,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "d66cc8ad2beae5fc2e38",
-    "title": "TROTWOOD",
-    "start": "2026-12-05T20:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "6ae0f5a208057e212df5",
     "title": "Julien Lieb",
     "start": "2026-12-05T20:30:00+01:00",
@@ -719,39 +576,6 @@
     "description": "",
     "url": "https://lechambon.fr/culture/",
     "source": " Salles Chambon-Feugerolles"
-  },
-  {
-    "id": "6f1f8fd2612cab694d47",
-    "title": "HUGUES LAVIGNE",
-    "start": "2026-12-05T20:30:00+01:00",
-    "venue": "Les 3 Ducs",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.lestroisducs.fr/artiste/hugues-lavigne",
-    "source": "Les 3 Ducs"
-  },
-  {
-    "id": "933183aa7980f22fbac5",
-    "title": "​",
-    "start": "2026-12-06T15:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "c6df29f330ee1ab833b5",
-    "title": "DUB INC",
-    "start": "2026-12-06T19:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/dub-inc/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "650cab92c730403e89d0",
@@ -940,8 +764,8 @@
     "source": "Le Fil"
   },
   {
-    "id": "fc54c3edad96120f92bb",
-    "title": "ESTHER & SYLVIE",
+    "id": "927a1c5baecd30a4fa38",
+    "title": "Use tab to navigate through the menu items.",
     "start": "2026-12-13T15:00:00+01:00",
     "venue": "Théâtre de Poche des Brankignols",
     "city": "Saint-Étienne",
@@ -1010,17 +834,6 @@
     "description": "",
     "url": "https://saint-chamond.fr/events/concert-jeune-public-labecedaire-de-boris-vian/",
     "source": "Salle Aristide Briand"
-  },
-  {
-    "id": "0509c3bb8dca8d11d941",
-    "title": "Blue Chorus Orchestra",
-    "start": "2026-12-17T20:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "b5431b961cb9a586336a",
@@ -1127,12 +940,12 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "8357246e5568c9d617f7",
-    "title": "Le monde merveilleux de",
+    "id": "84f213947041e6e526ac",
+    "title": "SPECTACLES ENFANTS",
     "start": "2026-12-22T15:00:00+01:00",
     "venue": "Théâtre de Poche des Brankignols",
     "city": "Saint-Étienne",
-    "category": "Humour",
+    "category": "Théâtre",
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
@@ -1149,8 +962,8 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "08c939664d772d914f88",
-    "title": "STANISLAS",
+    "id": "256bc8629361d0f42ea5",
+    "title": "​",
     "start": "2026-12-29T15:00:00+01:00",
     "venue": "Théâtre de Poche des Brankignols",
     "city": "Saint-Étienne",
@@ -1197,6 +1010,17 @@
     "description": "",
     "url": "https://laricane.com/event/reveillon-du-31-19h45/",
     "source": "La Ricane"
+  },
+  {
+    "id": "6f71c75bc3c56577292d",
+    "title": "Jean CAPORIONDO",
+    "start": "2027-01-03T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "1beca2570dfff1115b8f",
@@ -1257,6 +1081,17 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/yazid-assoumani",
     "source": "Les 3 Ducs"
+  },
+  {
+    "id": "36e842c261f56c5543e9",
+    "title": "​",
+    "start": "2027-01-10T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "ae0fbe61a94d79f3d248",
@@ -1347,6 +1182,17 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/thomas-marty/",
     "source": "Zénith Sainté"
+  },
+  {
+    "id": "03a434f14082ac832b2d",
+    "title": "TROTWOOD",
+    "start": "2027-01-16T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "c1c2d2f55356fbf4cfa2",
@@ -1562,6 +1408,17 @@
     "description": "",
     "url": "https://laricane.com/event/duo-dimpro/",
     "source": "La Ricane"
+  },
+  {
+    "id": "d71b81f8e8035781243c",
+    "title": "DOUBLE JE",
+    "start": "2027-01-24T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "e59b06581a7e3cc0a635",
@@ -2079,6 +1936,17 @@
     "source": "Salle Aristide Briand"
   },
   {
+    "id": "dde8f7b2a5fdf7b031a7",
+    "title": "Bertrand GORMAND",
+    "start": "2027-02-11T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "b3d28e050fe31d4e2d3c",
     "title": "GAGA FIGHT",
     "start": "2027-02-11T20:30:00+01:00",
@@ -2123,6 +1991,17 @@
     "source": "Zénith Sainté"
   },
   {
+    "id": "6131cfce1bdfda2f8843",
+    "title": "AD LIBITUM",
+    "start": "2027-02-13T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "b9476fda9e470d13eca2",
     "title": "MELHA BEDIA",
     "start": "2027-02-13T20:30:00+01:00",
@@ -2154,6 +2033,28 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/faut-pas-pousser-papy-et-mamy-dans-les-orties/",
     "source": "La Comète"
+  },
+  {
+    "id": "fa104990c45fe08d2f8b",
+    "title": "SPECTACLES ENFANTS",
+    "start": "2027-02-15T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
+    "id": "87130dc740136600a282",
+    "title": "​",
+    "start": "2027-02-16T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "db2f7a60dd5749494ea2",
@@ -2661,6 +2562,17 @@
     "source": "Comédie Sainté"
   },
   {
+    "id": "38395a2ec3fa2b33281e",
+    "title": "PEPPE BRIGANTE",
+    "start": "2027-03-04T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Opéra-Danse",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "b7ec5432a360eba18d64",
     "title": "SALUT L’ORAGE Release party",
     "start": "2027-03-04T20:30:00+01:00",
@@ -2780,6 +2692,17 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/soiree-entre-meufs",
     "source": "Les 3 Ducs"
+  },
+  {
+    "id": "a1c4eb45f49bb7094af7",
+    "title": "RENEE BARBIER",
+    "start": "2027-03-07T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "4b41a7741258e6035738",
@@ -2959,6 +2882,17 @@
     "source": "La Ricane"
   },
   {
+    "id": "fede71c2b93cd60636f3",
+    "title": "TROTWOOD",
+    "start": "2027-03-14T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "a2579e2ad45fddf77e12",
     "title": "Concert - André Manoukian et Rosemary Stanley",
     "start": "2027-03-14T17:00:00+01:00",
@@ -3103,6 +3037,17 @@
     "source": "Salle Aristide Briand"
   },
   {
+    "id": "14138585343b0971866a",
+    "title": "Hot Swing Quartet",
+    "start": "2027-03-18T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "8cd7a8618f22971b84ad",
     "title": "High Fade",
     "start": "2027-03-18T20:30:00+01:00",
@@ -3191,6 +3136,17 @@
     "source": "Les 3 Ducs"
   },
   {
+    "id": "1809d490cb8206d1d3f8",
+    "title": "BlueSperanza",
+    "start": "2027-03-21T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "0b05ba9f4d2167922df3",
     "title": "Ninho Quattro Tour",
     "start": "2027-03-21T18:00:00+01:00",
@@ -3254,6 +3210,17 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-danse/piracema-parabelo/s-915/",
     "source": "Opéra Sainté"
+  },
+  {
+    "id": "17ad7f5842ced7f1c2c2",
+    "title": "TROTWOOD",
+    "start": "2027-03-25T20:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "84f4b30190fe7c692aa1",
@@ -3426,6 +3393,17 @@
     "source": "Les 3 Ducs"
   },
   {
+    "id": "e5926619a628291a9df8",
+    "title": "Tarkeada & Trotwood",
+    "start": "2027-04-03T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "cf9c3156dff2dad15ec0",
     "title": "Assassin + Triptik",
     "start": "2027-04-03T20:30:00+02:00",
@@ -3446,6 +3424,17 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/enzo-tarantini",
     "source": "Les 3 Ducs"
+  },
+  {
+    "id": "f8c27a58af5bf402e7b9",
+    "title": "TURICA DONCEL",
+    "start": "2027-04-04T15:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "d1d3cccb79ea5ef91eec",
@@ -3807,6 +3796,17 @@
     "source": "Les 3 Ducs"
   },
   {
+    "id": "386172eda8185ab05aff",
+    "title": "MARTINE",
+    "start": "2027-05-02T15:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Humour",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "790ce980785d06415c3a",
     "title": "Secrets de beatmaker",
     "start": "2027-05-11T18:30:00+02:00",
@@ -3850,6 +3850,17 @@
     "source": "Opéra Sainté"
   },
   {
+    "id": "82672391ae7bed67fe55",
+    "title": "LATIN NOVA",
+    "start": "2027-05-13T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "5e5de863d5bb2fac45ee",
     "title": "GAGA FIGHT",
     "start": "2027-05-13T20:30:00+02:00",
@@ -3881,6 +3892,17 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/802560-quartier-culturel-saint-francois-atelier-de-criee",
     "source": "Théâtre Le Verso"
+  },
+  {
+    "id": "56df70873443c688b790",
+    "title": "Séneçon",
+    "start": "2027-05-20T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "aca77dad62f2cecef561",
@@ -3927,6 +3949,28 @@
     "source": "Zénith Sainté"
   },
   {
+    "id": "250f86ac55f95a043333",
+    "title": "TROTWOOD",
+    "start": "2027-05-22T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
+    "id": "212767e925273475af0d",
+    "title": "THEATRE - comédie",
+    "start": "2027-05-23T15:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "36a0b935841da994fad8",
     "title": "Les Martinets, une conférence-spectacle presque pas anthropocentrée ! [ Des plumes à 360° ] Du",
     "start": "2027-05-23T16:30:00+02:00",
@@ -3966,6 +4010,17 @@
     "source": "Théâtre Le Verso"
   },
   {
+    "id": "484366dee7df133f5257",
+    "title": "Ce soir, on chante !",
+    "start": "2027-05-27T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
+  },
+  {
     "id": "b997d54e72438b10edc3",
     "title": "[ Quartier Culturel Saint-François ] La fête des voisin.e.s - 2eme édition",
     "start": "2027-05-28T16:30:00+02:00",
@@ -3986,6 +4041,17 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/sarah-schwab-2027/",
     "source": "Zénith Sainté"
+  },
+  {
+    "id": "ac61d5bd5f475aa6d730",
+    "title": "CHUQUIAPU",
+    "start": "2027-06-03T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "2d9566e831ea9d161472",
@@ -4057,6 +4123,17 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/frederic-francois/",
     "source": "Zénith Sainté"
+  },
+  {
+    "id": "ecea7ebb4bd1d92db8ba",
+    "title": "TROTWOOD",
+    "start": "2027-06-12T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "3dc8d38a415d6ec497ed",
@@ -4160,6 +4237,17 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-Musique/les-liberations/s-898/",
     "source": "Opéra Sainté"
+  },
+  {
+    "id": "eb0336435d03dfae8315",
+    "title": "JULIET’",
+    "start": "2027-06-24T20:00:00+02:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "25a98eda487f55a46981",
@@ -4341,6 +4429,17 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/nash/",
     "source": "La Comète"
+  },
+  {
+    "id": "53ba073698a43efabfea",
+    "title": "NINA AZOULAI",
+    "start": "2027-11-26T20:30:00+01:00",
+    "venue": "Les 3 Ducs",
+    "city": "Saint-Étienne",
+    "category": "Humour",
+    "description": "",
+    "url": "https://www.lestroisducs.fr/artiste/nina-azoulai",
+    "source": "Les 3 Ducs"
   },
   {
     "id": "07fbf263393fd8a2840d",
