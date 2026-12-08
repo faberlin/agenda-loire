@@ -578,17 +578,6 @@
     "source": " Salles Chambon-Feugerolles"
   },
   {
-    "id": "650cab92c730403e89d0",
-    "title": "Jam Session",
-    "start": "2026-12-07T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jam-session-135/",
-    "source": "Le Solar"
-  },
-  {
     "id": "c767b6d9c4bed4016c05",
     "title": "ERIC FRATICELLI",
     "start": "2026-12-08T20:30:00+01:00",
@@ -1160,17 +1149,6 @@
     "description": "",
     "url": "https://choktheatre.com/scene-ouverte-coup-de-lune-janvier-2027/",
     "source": "Chok Théâtre"
-  },
-  {
-    "id": "0fdce4d60df29c779869",
-    "title": "Atelier chorégraphique",
-    "start": "2027-01-16T10:00:00+01:00",
-    "venue": "La Comète",
-    "city": "Saint-Étienne",
-    "category": "Opéra-Danse",
-    "description": "",
-    "url": "https://lacomete.saint-etienne.fr/evenements/atelier-choregraphique/",
-    "source": "La Comète"
   },
   {
     "id": "8418f1c9ebc804a5e41c",
@@ -2178,8 +2156,8 @@
     "source": "ArcomiK"
   },
   {
-    "id": "b69dcf387706fe6b7059",
-    "title": "Lee Fields",
+    "id": "bf013d961daacef17c98",
+    "title": "Lee Fields + Indawa",
     "start": "2027-02-20T20:30:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -4136,6 +4114,17 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
+    "id": "0a937683d3eba296151d",
+    "title": "Le Chœur Du Sud",
+    "start": "2027-06-13T18:00:00+02:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/le-choeur-du-sud-2/",
+    "source": "Zénith Sainté"
+  },
+  {
     "id": "3dc8d38a415d6ec497ed",
     "title": "Turandot Giacomo Puccini Opéra en trois actes",
     "start": "2027-06-16T20:00:00+02:00",
@@ -4285,6 +4274,17 @@
     "category": "Concerts",
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/vianney/",
+    "source": "Zénith Sainté"
+  },
+  {
+    "id": "acb54f6514a220fe7e2e",
+    "title": "Pierre-Emmanuel Barré & Aymeric Lompret Une Heure Trente - Tournée",
+    "start": "2027-10-02T20:00:00+02:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/pierre-emmanuel-barre-aymeric-lompret/",
     "source": "Zénith Sainté"
   },
   {
