@@ -578,17 +578,6 @@
     "source": " Salles Chambon-Feugerolles"
   },
   {
-    "id": "c767b6d9c4bed4016c05",
-    "title": "ERIC FRATICELLI",
-    "start": "2026-12-08T20:30:00+01:00",
-    "venue": "Le Panassa",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://lacomete.saint-etienne.fr/evenements/eric-fraticelli/",
-    "source": "La Comète"
-  },
-  {
     "id": "a35c8d5bec0bf50a4514",
     "title": "Kósmos ! Canticum Novum",
     "start": "2026-12-09T20:00:00+01:00",
@@ -603,6 +592,17 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-Musique/kosmos-/s-890/",
     "source": "Opéra Sainté"
+  },
+  {
+    "id": "87e204af146d354a43ce",
+    "title": "Retour",
+    "start": "2026-12-09T20:30:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/salut-lorage-2/",
+    "source": "Le Fil"
   },
   {
     "id": "53d5562633fe1f9d7a3e",
@@ -1149,6 +1149,17 @@
     "description": "",
     "url": "https://choktheatre.com/scene-ouverte-coup-de-lune-janvier-2027/",
     "source": "Chok Théâtre"
+  },
+  {
+    "id": "cad710e030d72b368857",
+    "title": "ATELIER CHOREGRAPHIQUE",
+    "start": "2027-01-16T10:00:00+01:00",
+    "venue": "La Comète",
+    "city": "Saint-Étienne",
+    "category": "Opéra-Danse",
+    "description": "",
+    "url": "https://lacomete.saint-etienne.fr/evenements/atelier-choregraphique/",
+    "source": "La Comète"
   },
   {
     "id": "8418f1c9ebc804a5e41c",
@@ -2551,17 +2562,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "b7ec5432a360eba18d64",
-    "title": "SALUT L’ORAGE Release party",
-    "start": "2027-03-04T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/salut-lorage-2/",
-    "source": "Le Fil"
-  },
-  {
     "id": "e3acf8bbeee1c59d32b4",
     "title": "GAGA FIGHT",
     "start": "2027-03-04T20:30:00+01:00",
@@ -3810,6 +3810,17 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-jeune_public/antichambre/s-919/",
     "source": "Opéra Sainté"
+  },
+  {
+    "id": "de2f61cf590fa23f1c7c",
+    "title": "Nos Talents Sur Scène Tremplin des musiques actuelles 2027",
+    "start": "2027-05-12T19:30:00+02:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/nos-talents-sur-scene-2/",
+    "source": "Le Fil"
   },
   {
     "id": "ef3d7222ecb2cb10e9b5",
