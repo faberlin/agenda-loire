@@ -594,28 +594,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "87e204af146d354a43ce",
-    "title": "Retour",
-    "start": "2026-12-09T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/salut-lorage-2/",
-    "source": "Le Fil"
-  },
-  {
-    "id": "53d5562633fe1f9d7a3e",
-    "title": "Cœur de Pirate + Suzanne Belaubre",
-    "start": "2026-12-09T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/coeur-de-pirate/",
-    "source": "Le Fil"
-  },
-  {
     "id": "123ed550d9cb0a0dd6f9",
     "title": "Teaser vivant : Compagnie du Crabe barbu",
     "start": "2026-12-10T14:00:00+01:00",
@@ -764,8 +742,8 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "d2e3b65c7f657d92853c",
-    "title": "KABARAOKE",
+    "id": "8fb45a0b38cbfa87aa81",
+    "title": "Complet sur Internet KABARAOKE",
     "start": "2026-12-13T16:30:00+01:00",
     "venue": "Théâtre Le Verso",
     "city": "Saint-Étienne",
@@ -773,6 +751,17 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/801972-kabaraoke",
     "source": "Théâtre Le Verso"
+  },
+  {
+    "id": "29a90db815830b3574ab",
+    "title": "Quand les femmes des uns font le bonheur des autres à Saint-Étienne",
+    "start": "2026-12-13T20:00:00+01:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a07d56-1278-7ebc-95b3-0e10a8bd43c3",
+    "source": "Agenda Culturel"
   },
   {
     "id": "5f18014cf0ec7c861e19",
@@ -2562,6 +2551,17 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
+    "id": "b7ec5432a360eba18d64",
+    "title": "SALUT L’ORAGE Release party",
+    "start": "2027-03-04T20:30:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/salut-lorage-2/",
+    "source": "Le Fil"
+  },
+  {
     "id": "e3acf8bbeee1c59d32b4",
     "title": "GAGA FIGHT",
     "start": "2027-03-04T20:30:00+01:00",
@@ -4054,6 +4054,17 @@
     "source": "Zénith Sainté"
   },
   {
+    "id": "cd8f0e5602996d109ea9",
+    "title": "Gaga des Stéphanois à Saint-Étienne",
+    "start": "2027-06-04T20:00:00+02:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a068de-b3db-75ed-a76e-fb62c10b240c",
+    "source": "Agenda Culturel"
+  },
+  {
     "id": "531d4475e8bd7379a265",
     "title": "Vite, un selfie ! Compagnie Lucamoros Peinture et chant, dès 8 ans",
     "start": "2027-06-05T16:00:00+02:00",
@@ -4101,6 +4112,17 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/802749-la-nuit-lordure",
     "source": "Théâtre Le Verso"
+  },
+  {
+    "id": "c714ab16ea96aecbf98f",
+    "title": "Triomphe Comedy Club à Saint-Étienne",
+    "start": "2027-06-10T20:00:00+02:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Humour",
+    "description": "",
+    "url": "/favori/garder?event=01a03801-4856-7c1b-a0a0-49729278952f",
+    "source": "Agenda Culturel"
   },
   {
     "id": "ac21252886b680cab02d",
