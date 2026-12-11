@@ -594,17 +594,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "123ed550d9cb0a0dd6f9",
-    "title": "Teaser vivant : Compagnie du Crabe barbu",
-    "start": "2026-12-10T14:00:00+01:00",
-    "venue": "Théâtre Le Verso",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://billetterie-leverso.mapado.com/event/801608-teaser-vivant-compagnie-du-crabe-barbu",
-    "source": "Théâtre Le Verso"
-  },
-  {
     "id": "164b7ba62ac781f394fb",
     "title": "Traversée Ensemble SyLF Théâtre musical, dès 11 ans",
     "start": "2026-12-10T20:00:00+01:00",
@@ -619,17 +608,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-jeune_public/traversee/s-903/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "ca130afa4130d6c50ed6",
-    "title": "THE AMY WINEHOUSE BAND",
-    "start": "2026-12-10T20:30:00+01:00",
-    "venue": "Le Panassa",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://lacomete.saint-etienne.fr/evenements/the-amy-winehouse-band/",
-    "source": "La Comète"
   },
   {
     "id": "fd665b9f4657c261d7e2",
@@ -1991,8 +1969,8 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "e3a6285943f4dd43ae57",
-    "title": "SAINTÉ DUB CLUB BRAIN DAMAGE X SIR JEAN + IRATION STEPPAS + DAWA HIFI FEAT DAVOJAH + STEEL ALIVE + DU3 GRAMOPHONE",
+    "id": "b15b583288fcd976d991",
+    "title": "SAINTÉ DUB CLUB BRAIN DAMAGE X SIR JEAN + IRATION STEPPAS + DAWA HIFI FEAT DAVOJAH + STEEL ALIVE + DUB GRAMOPHONE",
     "start": "2027-02-13T23:00:00+01:00",
     "venue": "Le Fil",
     "city": "Saint-Étienne",
@@ -4114,17 +4092,6 @@
     "source": "Théâtre Le Verso"
   },
   {
-    "id": "c714ab16ea96aecbf98f",
-    "title": "Triomphe Comedy Club à Saint-Étienne",
-    "start": "2027-06-10T20:00:00+02:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "/favori/garder?event=01a03801-4856-7c1b-a0a0-49729278952f",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "ac21252886b680cab02d",
     "title": "FREDERIC FRANCOIS",
     "start": "2027-06-12T20:00:00+02:00",
@@ -4134,6 +4101,17 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/frederic-francois/",
     "source": "Zénith Sainté"
+  },
+  {
+    "id": "bc709cadfe6972651a6f",
+    "title": "Fou des verts ! à Saint-Étienne",
+    "start": "2027-06-12T20:00:00+02:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a0d384-0910-7a55-ae13-5c32dd136bda",
+    "source": "Agenda Culturel"
   },
   {
     "id": "ecea7ebb4bd1d92db8ba",
@@ -4508,24 +4486,6 @@
     "source": "La Comète"
   },
   {
-    "id": "41ad3c2d7bf2daee2d06",
-    "title": "Ivanov",
-    "start": "2027-12-08T20:00:00+01:00",
-    "end": "2027-12-10T20:00:00+01:00",
-    "sessions": [
-      "2027-12-08T20:00:00+01:00",
-      "2027-12-09T19:00:00+01:00",
-      "2027-12-10T20:00:00+01:00"
-    ],
-    "session_count": 3,
-    "venue": "La Comédie",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://www.lacomedie.fr/programmation/la-saison-26-27/coproduction/ivanov",
-    "source": "Comédie Sainté"
-  },
-  {
     "id": "83fcc3504506297800e8",
     "title": "Qui som?",
     "start": "2027-12-15T20:00:00+01:00",
@@ -4670,6 +4630,17 @@
     "category": "Concerts",
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/irish-celtic/",
+    "source": "Zénith Sainté"
+  },
+  {
+    "id": "7d608cdad2f51310626d",
+    "title": "Ilyes Djadel Déjà",
+    "start": "2028-05-12T20:00:00+02:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/ilyes-djadel/",
     "source": "Zénith Sainté"
   }
 ]
