@@ -610,28 +610,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "fd665b9f4657c261d7e2",
-    "title": "Hommage à Ella Fitzgerald",
-    "start": "2026-12-11T19:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/hommage-a-ella-fitzgerald/",
-    "source": "Le Solar"
-  },
-  {
-    "id": "096bf45691e170b7a495",
-    "title": "THE JEFF PANACLOC COMPANY",
-    "start": "2026-12-11T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/the-jeff-panacloc-company/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "5a218becc065a5141a53",
     "title": "Rêverie",
     "start": "2026-12-11T20:00:00+01:00",
@@ -641,28 +619,6 @@
     "description": "",
     "url": "https://choktheatre.com/reverie/",
     "source": "Chok Théâtre"
-  },
-  {
-    "id": "bb8f23978bc25a3cfab7",
-    "title": "Polyphonies et percussions - les mécanos",
-    "start": "2026-12-11T20:00:00+01:00",
-    "venue": "Salle Aristide Briand",
-    "city": "Saint-Chamond",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://saint-chamond.fr/events/polyphonies-et-percussions-les-mecanos/",
-    "source": "Salle Aristide Briand"
-  },
-  {
-    "id": "d6d3a75f587dbfa426cf",
-    "title": "ANNULÉ /// Guadal Tejaz + 111",
-    "start": "2026-12-11T20:30:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/guadal-tejaz/",
-    "source": "Le Fil"
   },
   {
     "id": "f614106840e8a71b11c2",
@@ -729,17 +685,6 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/801972-kabaraoke",
     "source": "Théâtre Le Verso"
-  },
-  {
-    "id": "29a90db815830b3574ab",
-    "title": "Quand les femmes des uns font le bonheur des autres à Saint-Étienne",
-    "start": "2026-12-13T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a07d56-1278-7ebc-95b3-0e10a8bd43c3",
-    "source": "Agenda Culturel"
   },
   {
     "id": "5f18014cf0ec7c861e19",
@@ -4032,17 +3977,6 @@
     "source": "Zénith Sainté"
   },
   {
-    "id": "cd8f0e5602996d109ea9",
-    "title": "Gaga des Stéphanois à Saint-Étienne",
-    "start": "2027-06-04T20:00:00+02:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a068de-b3db-75ed-a76e-fb62c10b240c",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "531d4475e8bd7379a265",
     "title": "Vite, un selfie ! Compagnie Lucamoros Peinture et chant, dès 8 ans",
     "start": "2027-06-05T16:00:00+02:00",
@@ -4101,17 +4035,6 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/frederic-francois/",
     "source": "Zénith Sainté"
-  },
-  {
-    "id": "bc709cadfe6972651a6f",
-    "title": "Fou des verts ! à Saint-Étienne",
-    "start": "2027-06-12T20:00:00+02:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0d384-0910-7a55-ae13-5c32dd136bda",
-    "source": "Agenda Culturel"
   },
   {
     "id": "ecea7ebb4bd1d92db8ba",
