@@ -621,28 +621,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "f614106840e8a71b11c2",
-    "title": "CHARLIE ET STYLIEN",
-    "start": "2026-12-11T20:30:00+01:00",
-    "venue": "Les 3 Ducs",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://www.lestroisducs.fr/artiste/charlie-et-stylien",
-    "source": "Les 3 Ducs"
-  },
-  {
-    "id": "20f6dca362ecc34b7891",
-    "title": "SOIREE CABAROKE Cabaret · Chanson · Karaoké",
-    "start": "2026-12-12T19:30:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Spectacle",
-    "description": "",
-    "url": "https://laricane.com/event/soiree-cabaroke/",
-    "source": "La Ricane"
-  },
-  {
     "id": "5e9cf174428fc803a328",
     "title": "SALIMA PASSION",
     "start": "2026-12-12T20:30:00+01:00",
@@ -652,17 +630,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/salima-passion",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "f9590903ef91c74a6535",
-    "title": "Mamacita Une nuit de reggaeton !",
-    "start": "2026-12-12T23:00:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/mamacita/",
-    "source": "Le Fil"
   },
   {
     "id": "927a1c5baecd30a4fa38",
@@ -685,6 +652,28 @@
     "description": "",
     "url": "https://billetterie-leverso.mapado.com/event/801972-kabaraoke",
     "source": "Théâtre Le Verso"
+  },
+  {
+    "id": "29a90db815830b3574ab",
+    "title": "Quand les femmes des uns font le bonheur des autres à Saint-Étienne",
+    "start": "2026-12-13T20:00:00+01:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a07d56-1278-7ebc-95b3-0e10a8bd43c3",
+    "source": "Agenda Culturel"
+  },
+  {
+    "id": "0b9c0d9da92c09e0a28e",
+    "title": "Lola Bulle à Saint-Étienne",
+    "start": "2026-12-13T20:00:00+01:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a25cb7-d0be-7f2e-9c13-497c448c78af",
+    "source": "Agenda Culturel"
   },
   {
     "id": "5f18014cf0ec7c861e19",
@@ -3336,6 +3325,17 @@
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
+  },
+  {
+    "id": "19e0edaa2b705e5f6357",
+    "title": "Impro Matrus à Saint-Étienne",
+    "start": "2027-04-04T20:00:00+02:00",
+    "venue": "Comédie Triomphe",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "/favori/garder?event=01a1e4df-9574-7b77-b7b4-c3b62fec1f33",
+    "source": "Agenda Culturel"
   },
   {
     "id": "d1d3cccb79ea5ef91eec",
