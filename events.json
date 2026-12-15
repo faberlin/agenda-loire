@@ -632,28 +632,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "5f18014cf0ec7c861e19",
-    "title": "Jam Session",
-    "start": "2026-12-14T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jam-session-136/",
-    "source": "Le Solar"
-  },
-  {
-    "id": "7ace2d7f2ce8016b763b",
-    "title": "Soirée des Ateliers du Conservatoire Massenet",
-    "start": "2026-12-15T19:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/soiree-des-ateliers-du-conservatoire-massenet/",
-    "source": "Le Solar"
-  },
-  {
     "id": "17ce3847501d4644b88c",
     "title": "Un bateau Compagnie Sans Soucis Marionnettes, musique, images animées, dès 3 ans",
     "start": "2026-12-16T15:00:00+01:00",
@@ -1837,6 +1815,17 @@
     "source": "Les 3 Ducs"
   },
   {
+    "id": "1c420c0e8d8eb4b13b58",
+    "title": "Les promesses du Capitaine Crochet",
+    "start": "2027-02-12T20:00:00+01:00",
+    "venue": "Le Panassa",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://lacomete.saint-etienne.fr/evenements/les-promesses-du-capitaine-crochet/",
+    "source": "La Comète"
+  },
+  {
     "id": "7b2e9a09c03235f50685",
     "title": "La P’tite Fumée + CT-84",
     "start": "2027-02-12T20:30:00+01:00",
@@ -2660,6 +2649,17 @@
     "description": "",
     "url": "https://saint-chamond.fr/events/theatre-gisele-halimi-une-farouche-liberte/",
     "source": "Salle Aristide Briand"
+  },
+  {
+    "id": "9e175576cf3a41a6af10",
+    "title": "Victor Lee Gabriel · Release Party + Tom Bird",
+    "start": "2027-03-11T20:30:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/victor-lee-gabriel-release-party/",
+    "source": "Le Fil"
   },
   {
     "id": "99a0c903c38abfc9c300",
