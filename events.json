@@ -649,17 +649,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "2cde43869b79ae7969f5",
-    "title": "Concert jeune public - \"L’abécédaire de Boris Vian\"",
-    "start": "2026-12-16T15:00:00+01:00",
-    "venue": "Salle Aristide Briand",
-    "city": "Saint-Chamond",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://saint-chamond.fr/events/concert-jeune-public-labecedaire-de-boris-vian/",
-    "source": "Salle Aristide Briand"
-  },
-  {
     "id": "b5431b961cb9a586336a",
     "title": "VERT DE RIRE COMEDY CLUB !",
     "start": "2026-12-17T21:00:00+01:00",
@@ -731,28 +720,6 @@
     "source": "La Comète"
   },
   {
-    "id": "2719c7fb80f72639e690",
-    "title": "Friandise et dynamite à Saint-Étienne",
-    "start": "2026-12-20T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0af9c-7253-74af-bc44-708b0e62fb46",
-    "source": "Agenda Culturel"
-  },
-  {
-    "id": "97a535aa9eaac6e9b51c",
-    "title": "Les 2 Roses et le Méchant Gnome à Saint-Étienne",
-    "start": "2026-12-20T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0b8a2-9376-7112-ab79-4253126fb93d",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "49896f91aa8a60b98fcc",
     "title": "En attendant les barbares",
     "start": "2026-12-21T14:30:00+01:00",
@@ -795,17 +762,6 @@
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "f605aaf46b23a21e1d17",
-    "title": "Le Flocon magique à Saint-Étienne",
-    "start": "2026-12-22T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0d4ba-34ae-7145-8fd0-0968401b5dce",
-    "source": "Agenda Culturel"
   },
   {
     "id": "f93b54465b2ca7c7a064",
@@ -1017,6 +973,17 @@
     "description": "",
     "url": "https://choktheatre.com/scene-ouverte-coup-de-lune-janvier-2027/",
     "source": "Chok Théâtre"
+  },
+  {
+    "id": "3600ef9aaf94ff7e332c",
+    "title": "Diffuser sa musique en ligne Avec Tom Morvant du duo An'Om x Vayn",
+    "start": "2027-01-16T10:00:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/diffuser-sa-musique-en-ligne/",
+    "source": "Le Fil"
   },
   {
     "id": "cad710e030d72b368857",
@@ -2783,6 +2750,17 @@
     "source": "Salle Aristide Briand"
   },
   {
+    "id": "0f7c7b80ca1dd92f995d",
+    "title": "Initiation à l’éclairage Avec Rémi Mallet, technicien lumière",
+    "start": "2027-03-15T10:00:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/initiation-a-leclairage/",
+    "source": "Le Fil"
+  },
+  {
     "id": "60bc0b078e341812a272",
     "title": "Florian Caroubi Jean-Sébastien Bach, Franz Schubert",
     "start": "2027-03-15T20:00:00+01:00",
@@ -3466,6 +3444,17 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/belle-mere-a-vendre",
     "source": "Les 3 Ducs"
+  },
+  {
+    "id": "714d8f048df5f47b3a7f",
+    "title": "Sororité sonore Pratique collective en non-mixité",
+    "start": "2027-04-12T09:30:00+02:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/sororite-sonore/",
+    "source": "Le Fil"
   },
   {
     "id": "b20bffb488184e711a8f",
@@ -4363,6 +4352,17 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/nash/",
     "source": "La Comète"
+  },
+  {
+    "id": "85ee1a41a29c51e75def",
+    "title": "Robot Rock Alive Daft Punk Tribute",
+    "start": "2027-11-26T20:00:00+01:00",
+    "venue": "Zénith de Saint-Étienne",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.zenith-saint-etienne.fr/evenement/robot-rock-alive/",
+    "source": "Zénith Sainté"
   },
   {
     "id": "53ba073698a43efabfea",
