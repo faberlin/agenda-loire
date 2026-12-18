@@ -621,17 +621,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "927a1c5baecd30a4fa38",
-    "title": "Use tab to navigate through the menu items.",
-    "start": "2026-12-13T15:00:00+01:00",
-    "venue": "Théâtre de Poche des Brankignols",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
-    "source": "Théâtre de Poche des Brankignols"
-  },
-  {
     "id": "17ce3847501d4644b88c",
     "title": "Un bateau Compagnie Sans Soucis Marionnettes, musique, images animées, dès 3 ans",
     "start": "2026-12-16T15:00:00+01:00",
@@ -647,17 +636,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-jeune_public/un-bateau/s-904/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "b5431b961cb9a586336a",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2026-12-17T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-7/",
-    "source": "La Ricane"
   },
   {
     "id": "1b33399c423f7e66f23e",
@@ -718,6 +696,17 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/des-reves-dans-le-sable-festimomes/",
     "source": "La Comète"
+  },
+  {
+    "id": "a5270bac5e7a07f57214",
+    "title": "Use tab to navigate through the menu items.",
+    "start": "2026-12-20T15:00:00+01:00",
+    "venue": "Théâtre de Poche des Brankignols",
+    "city": "Saint-Étienne",
+    "category": "Théâtre",
+    "description": "",
+    "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
+    "source": "Théâtre de Poche des Brankignols"
   },
   {
     "id": "49896f91aa8a60b98fcc",
@@ -975,17 +964,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "3600ef9aaf94ff7e332c",
-    "title": "Diffuser sa musique en ligne Avec Tom Morvant du duo An'Om x Vayn",
-    "start": "2027-01-16T10:00:00+01:00",
-    "venue": "Le Fil",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.le-fil.com/evenement/diffuser-sa-musique-en-ligne/",
-    "source": "Le Fil"
-  },
-  {
     "id": "cad710e030d72b368857",
     "title": "ATELIER CHOREGRAPHIQUE",
     "start": "2027-01-16T10:00:00+01:00",
@@ -1110,7 +1088,7 @@
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-7/",
+    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
     "source": "La Ricane"
   },
   {
@@ -1391,6 +1369,17 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/bigflo-oli/",
     "source": "Zénith Sainté"
+  },
+  {
+    "id": "475928f0aa5339d665d7",
+    "title": "Diffuser sa musique en ligne Avec Tom Morvant du duo An'Om x Vayn",
+    "start": "2027-01-29T10:00:00+01:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/diffuser-sa-musique-en-ligne/",
+    "source": "Le Fil"
   },
   {
     "id": "0832b33ac24a828256be",
@@ -1929,7 +1918,7 @@
     "title": "Emy",
     "start": "2027-02-18T20:30:00+01:00",
     "venue": "Salle Albert Camus",
-    "city": "Le Chambon Feugerolles",
+    "city": "Le Chambon Feugerolles COMPLET",
     "category": "Humour",
     "description": "",
     "url": "https://www.arcomik.com/event/decouvrir-emy-au-festival-arcomik/",
@@ -1943,7 +1932,7 @@
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-7/",
+    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
     "source": "La Ricane"
   },
   {
@@ -2215,7 +2204,7 @@
     "title": "Mathieu Madénian",
     "start": "2027-02-26T20:00:00+01:00",
     "venue": "Salle Aristide Briand",
-    "city": "Saint-Chamond",
+    "city": "Saint-Chamond COMPLET",
     "category": "Humour",
     "description": "",
     "url": "https://www.arcomik.com/event/mathieu-madenian/",
@@ -2314,7 +2303,7 @@
     "title": "Alex Vizorek",
     "start": "2027-02-27T20:30:00+01:00",
     "venue": "La Comédie de Saint-Etienne",
-    "city": "Saint-Etienne",
+    "city": "Saint-Etienne COMPLET",
     "category": "Humour",
     "description": "",
     "url": "https://www.arcomik.com/event/alex-vizorek/",
@@ -3545,6 +3534,17 @@
     "source": "Théâtre Le Verso"
   },
   {
+    "id": "99ba3bf5659c00d76f72",
+    "title": "Sororité sonore Pratique collective en non-mixité",
+    "start": "2027-04-26T09:30:00+02:00",
+    "venue": "Le Fil",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://www.le-fil.com/evenement/sororite-sonore-2/",
+    "source": "Le Fil"
+  },
+  {
     "id": "85c72824905959c67b2c",
     "title": "J'étais parti·e, pardon (dans un autre univers)",
     "start": "2027-04-27T14:00:00+02:00",
@@ -4407,24 +4407,6 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/nordine-ganso/",
     "source": "La Comète"
-  },
-  {
-    "id": "83fcc3504506297800e8",
-    "title": "Qui som?",
-    "start": "2027-12-15T20:00:00+01:00",
-    "end": "2027-12-17T20:00:00+01:00",
-    "sessions": [
-      "2027-12-15T20:00:00+01:00",
-      "2027-12-16T20:00:00+01:00",
-      "2027-12-17T20:00:00+01:00"
-    ],
-    "session_count": 3,
-    "venue": "La Comédie",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://www.lacomedie.fr/programmation/la-saison-26-27/en-famille/qui-som",
-    "source": "Comédie Sainté"
   },
   {
     "id": "7d17be8b8ef1285913e2",
