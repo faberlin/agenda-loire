@@ -638,17 +638,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "1b33399c423f7e66f23e",
-    "title": "FABRICE EBOUÉ SolitudeS",
-    "start": "2026-12-18T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/fabrice-eboue/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "ba0649252acd4bfd052a",
     "title": "Didon et Énée Ensemble Les Surprises Pierre Lebon",
     "start": "2026-12-18T20:00:00+01:00",
@@ -698,28 +687,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "2719c7fb80f72639e690",
-    "title": "Friandise et dynamite à Saint-Étienne",
-    "start": "2026-12-20T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0af9c-7253-74af-bc44-708b0e62fb46",
-    "source": "Agenda Culturel"
-  },
-  {
-    "id": "97a535aa9eaac6e9b51c",
-    "title": "Les 2 Roses et le Méchant Gnome à Saint-Étienne",
-    "start": "2026-12-20T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0b8a2-9376-7112-ab79-4253126fb93d",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "49896f91aa8a60b98fcc",
     "title": "En attendant les barbares",
     "start": "2026-12-21T14:30:00+01:00",
@@ -764,17 +731,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "f605aaf46b23a21e1d17",
-    "title": "Le Flocon magique à Saint-Étienne",
-    "start": "2026-12-22T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a0d4ba-34ae-7145-8fd0-0968401b5dce",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "f93b54465b2ca7c7a064",
     "title": "En attendant les barbares",
     "start": "2026-12-23T14:30:00+01:00",
@@ -814,28 +770,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "716f96bc1f8a4b686880",
-    "title": "REVEILLON DU 31 – 17H45",
-    "start": "2026-12-31T17:45:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/reveillon-du-31-17h45/",
-    "source": "La Ricane"
-  },
-  {
-    "id": "cae9f1713f90b54898dc",
-    "title": "REVEILLON DU 31 – 19H45",
-    "start": "2026-12-31T19:45:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/reveillon-du-31-19h45/",
-    "source": "La Ricane"
-  },
-  {
     "id": "6f71c75bc3c56577292d",
     "title": "Jean CAPORIONDO",
     "start": "2027-01-03T15:00:00+01:00",
@@ -872,17 +806,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/gaga-fight-25",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "e5fa91725c5498a25510",
-    "title": "Il Etait une Fois… Ennio Morricone & Nino Rota",
-    "start": "2027-01-08T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/il-etait-une-fois/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "68b7d664dd3df3f2d655",
@@ -1008,17 +931,6 @@
     "source": "La Comète"
   },
   {
-    "id": "8418f1c9ebc804a5e41c",
-    "title": "THOMAS MARTY",
-    "start": "2027-01-16T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/thomas-marty/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "03a434f14082ac832b2d",
     "title": "TROTWOOD",
     "start": "2027-01-16T20:00:00+01:00",
@@ -1039,17 +951,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/leandre",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "ce3024e3c44bc96dc80b",
-    "title": "CRIMINEL ET (PRESQUE) CELEBRE",
-    "start": "2027-01-16T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/criminel-et-presque-celebre/",
-    "source": "La Ricane"
   },
   {
     "id": "6402c16981fd0e67c687",
@@ -1112,28 +1013,6 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/ilyes-djadel-complet/",
     "source": "La Comète"
-  },
-  {
-    "id": "eca8b232c986225553b1",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-01-21T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
-    "source": "La Ricane"
-  },
-  {
-    "id": "d97774ee5076614df1c0",
-    "title": "RFM PARTY 80 Les 20 ans",
-    "start": "2027-01-22T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/rfm-party-80/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "cc5f4449637b64574895",
@@ -1201,17 +1080,6 @@
     "source": "Opéra Sainté"
   },
   {
-    "id": "7da48d047ad38be2ad67",
-    "title": "OCTOGONE CAGE MADE IN SAINT-ETIENNE",
-    "start": "2027-01-23T19:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/octogone-cage/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "50996dbabe836e9d0369",
     "title": "Hacenoba Salsa : DJ Ré Mi Carte blanche aux danseurs 2 !",
     "start": "2027-01-23T20:30:00+01:00",
@@ -1232,17 +1100,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/les-trois-ducs-comedy-club-17",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "bb3013de5a66fdb062a6",
-    "title": "DUO D’",
-    "start": "2027-01-23T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/duo-dimpro-2/",
-    "source": "La Ricane"
   },
   {
     "id": "d71b81f8e8035781243c",
@@ -1333,17 +1190,6 @@
     "source": "La Comète"
   },
   {
-    "id": "34c7defacbda807c212d",
-    "title": "FOREVER THE BEST SHOW ABOUT THE KING OF POP",
-    "start": "2027-01-27T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/forever/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "7de38acb3646dd86581c",
     "title": "Cytotec",
     "start": "2027-01-27T20:00:00+01:00",
@@ -1393,17 +1239,6 @@
     "source": "Le Fil"
   },
   {
-    "id": "8754a3b9bbe1877a9367",
-    "title": "Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté • Reporté BIGFLO & OLI Karma tour",
-    "start": "2027-01-28T20:30:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/bigflo-oli/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "475928f0aa5339d665d7",
     "title": "Diffuser sa musique en ligne Avec Tom Morvant du duo An'Om x Vayn",
     "start": "2027-01-29T10:00:00+01:00",
@@ -1413,17 +1248,6 @@
     "description": "",
     "url": "https://www.le-fil.com/evenement/diffuser-sa-musique-en-ligne/",
     "source": "Le Fil"
-  },
-  {
-    "id": "0832b33ac24a828256be",
-    "title": "LES 4 SAISONS",
-    "start": "2027-01-29T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/les-4-saisons/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "4d323134e1e4c5c8b215",
@@ -1470,17 +1294,6 @@
     "source": "La Comète"
   },
   {
-    "id": "54df47d37e4ef7e13037",
-    "title": "BERNARD LAVILLIERS TOUR 2027",
-    "start": "2027-01-30T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/bernard-lavilliers/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "7f7a12cc65b1bb2111b2",
     "title": "Ultra Vomit",
     "start": "2027-01-30T20:30:00+01:00",
@@ -1512,28 +1325,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/mars-et-venus",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "a5fe6f3106cca3d0ccd5",
-    "title": "QUOI TOUT LE WEEK-END",
-    "start": "2027-01-30T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/quoi-tout-le-week-end-5/",
-    "source": "La Ricane"
-  },
-  {
-    "id": "2d9f72f946ce8a4fdda2",
-    "title": "500 VOIX POUR JOHNNY 10 ans après",
-    "start": "2027-01-31T18:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/500-voix-pour-johnny/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "cf5bc4cbfa7b6cd28c06",
@@ -1611,17 +1402,6 @@
     "source": "Le Fil"
   },
   {
-    "id": "ff13046f160a4f14029c",
-    "title": "GRAND CORPS MALADE",
-    "start": "2027-02-04T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/grand-corps-malade/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "a86e76fd81bf4678ee7a",
     "title": "L’Amour sorcier - Don Quichotte CCN - Ballet Biarritz Martin Harriague",
     "start": "2027-02-04T20:00:00+01:00",
@@ -1636,17 +1416,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-danse/l-amour-sorcier-don-quichotte/s-913/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "791e12a4fcdba0d90b84",
-    "title": "MICHELE LAROQUE ET KAD MERAD L'Age Bête",
-    "start": "2027-02-05T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/michele-laroque-et-kad-merad/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "5ea227caad04b4c62ebc",
@@ -1691,17 +1460,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/emilie-chasles",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "1bc6d7a7a3658abbe50a",
-    "title": "LES ETOILES DU CIRQUE DE PEKIN Odyssée",
-    "start": "2027-02-07T16:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/les-etoiles-du-cirque-de-pekin/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "90255b300bf6fa5c64a7",
@@ -1837,17 +1595,6 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "e2d6d9a45e36414aba87",
-    "title": "Véronic Dicaire",
-    "start": "2027-02-13T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/veronic-dicaire/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "6131cfce1bdfda2f8843",
     "title": "AD LIBITUM",
     "start": "2027-02-13T20:00:00+01:00",
@@ -1958,17 +1705,6 @@
     "source": "ArcomiK"
   },
   {
-    "id": "4d6e711bc2d8113336b2",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-02-18T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
-    "source": "La Ricane"
-  },
-  {
     "id": "f51f546236768cf6f4cf",
     "title": "Paul de Saint-Sernin",
     "start": "2027-02-19T20:00:00+01:00",
@@ -2066,17 +1802,6 @@
     "description": "",
     "url": "https://www.arcomik.com/event/guillaume-guisset-2/",
     "source": "ArcomiK"
-  },
-  {
-    "id": "5e9bea2fe8d555a1df99",
-    "title": "POUPEE GONFLANTE",
-    "start": "2027-02-20T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/poupee-gonflante/",
-    "source": "La Ricane"
   },
   {
     "id": "084206475ee7643fc1ce",
@@ -2233,17 +1958,6 @@
     "source": "ArcomiK"
   },
   {
-    "id": "3d826f691baaba4e53c9",
-    "title": "ALDEBERT Jamais adulte !",
-    "start": "2027-02-26T19:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/aldebert/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "e2aa78108f00b9bcf912",
     "title": "Mathieu Madénian",
     "start": "2027-02-26T20:00:00+01:00",
@@ -2354,17 +2068,6 @@
     "source": "ArcomiK"
   },
   {
-    "id": "5b1649429f906c365a31",
-    "title": "YVAN MARC CHANTE CABREL Chanson ·",
-    "start": "2027-02-27T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://laricane.com/event/yvan-marc-chante-cabrel/",
-    "source": "La Ricane"
-  },
-  {
     "id": "b01eb90e4d122b4bba11",
     "title": "CAPRA (une chèvre)",
     "start": "2027-03-02T20:00:00+01:00",
@@ -2463,17 +2166,6 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "41a4439c20fc5c90b389",
-    "title": "Magic System La Tournée des 30 Ans",
-    "start": "2027-03-05T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/magic-system/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "21e013f0234098da0b57",
     "title": "Roland à Roncevaux Auguste Mermet Grand Opéra français en quatre actes Première création depuis 1905",
     "start": "2027-03-05T20:00:00+01:00",
@@ -2522,17 +2214,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/tristan-lucas-2",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "5403f61e82ace67e797d",
-    "title": "Celtic Legends Tournée Anniversaire 25 ans",
-    "start": "2027-03-06T15:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/celtic-legends-2027/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "bb7e0f41a899a45918d1",
@@ -2602,17 +2283,6 @@
     "source": "Comédie Sainté"
   },
   {
-    "id": "cb57984616b5ee66ee49",
-    "title": "La lettre",
-    "start": "2027-03-10T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/la-lettre/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "62da2a81b915ad84f7e4",
     "title": "L’éloge du vide Du",
     "start": "2027-03-10T20:00:00+01:00",
@@ -2673,17 +2343,6 @@
     "source": "La Comète"
   },
   {
-    "id": "a14635bc6c5fc4b6b082",
-    "title": "PUTAIN DE RENAUD Pas un Hommage, une Révérence !",
-    "start": "2027-03-12T20:30:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/putain-de-renaud/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "935eb01e933f2e727ee0",
     "title": "Nous étions une armée",
     "start": "2027-03-12T20:30:00+01:00",
@@ -2704,17 +2363,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/nadege100gene",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "cf8de6856724d12c54f2",
-    "title": "REMI PEYRACHE CHANTE RENAUD Chanson ·",
-    "start": "2027-03-12T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://laricane.com/event/remi-peyrache-chante-renaud/",
-    "source": "La Ricane"
   },
   {
     "id": "b21c0f1e92f540123fdc",
@@ -2748,17 +2396,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/olivia-moore",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "53ade9c92f88e8215b3d",
-    "title": "INFLUENCEUSE EN 3 JOURS",
-    "start": "2027-03-13T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/influenceuse-en-3-jours-8/",
-    "source": "La Ricane"
   },
   {
     "id": "fede71c2b93cd60636f3",
@@ -2889,17 +2526,6 @@
     "source": "Théâtre Le Verso"
   },
   {
-    "id": "fb503c54735952a430aa",
-    "title": "K-POP SENSATIONS",
-    "start": "2027-03-18T19:30:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/k-pop-forever/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "7e636a60f5ac79c4bace",
     "title": "5ème Symphonie de Tchaïkovski Camille Pépin, Camille Saint-Saëns, Piotr Ilitch Tchaïkovski",
     "start": "2027-03-18T20:00:00+01:00",
@@ -2960,28 +2586,6 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "74f80f67e6b3d39718fa",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-03-18T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
-    "source": "La Ricane"
-  },
-  {
-    "id": "06efa0d289046d06989d",
-    "title": "MESSMER",
-    "start": "2027-03-19T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/messmer-2027/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "d3c0cdd0a951d2b0f48e",
     "title": "MARGOT DEMEURISSE",
     "start": "2027-03-19T20:30:00+01:00",
@@ -3004,17 +2608,6 @@
     "source": "Le Fil"
   },
   {
-    "id": "4c9fc2575cbb60f089fe",
-    "title": "KEEN’V À nos 20 ans",
-    "start": "2027-03-20T20:30:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/keenv/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "d037400d52d6a6432f1b",
     "title": "IKE",
     "start": "2027-03-20T20:30:00+01:00",
@@ -3035,17 +2628,6 @@
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "0b05ba9f4d2167922df3",
-    "title": "Ninho Quattro Tour",
-    "start": "2027-03-21T18:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/ninho/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "0f4f9f43c5237ff19bb0",
@@ -3501,17 +3083,6 @@
     "source": "Le Fil"
   },
   {
-    "id": "7eb2fc7b2757a4567780",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-04-15T21:00:00+02:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
-    "source": "La Ricane"
-  },
-  {
     "id": "95181af144d1f39941bd",
     "title": "LES TROIS DUCS COMEDY CLUB",
     "start": "2027-04-17T20:30:00+02:00",
@@ -3828,17 +3399,6 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "7f87657582d2c1a63bf6",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-05-20T21:00:00+02:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
-    "source": "La Ricane"
-  },
-  {
     "id": "0163b3ddd1e8fc686e3a",
     "title": "ARTHUR GOMEZ",
     "start": "2027-05-21T20:30:00+02:00",
@@ -3848,17 +3408,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/arthur-gomez",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "b712465f2edff4de1e95",
-    "title": "THE WORLD OF QUEEN L'hommage à la légende",
-    "start": "2027-05-22T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/the-world-of-queen-2/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "250f86ac55f95a043333",
@@ -3944,17 +3493,6 @@
     "source": "Théâtre Le Verso"
   },
   {
-    "id": "1986e67afd7f784cff9e",
-    "title": "SARAH SCHWAB Elles & Moi",
-    "start": "2027-06-03T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/sarah-schwab-2027/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "ac61d5bd5f475aa6d730",
     "title": "CHUQUIAPU",
     "start": "2027-06-03T20:00:00+02:00",
@@ -3977,17 +3515,6 @@
     "source": "Les 3 Ducs"
   },
   {
-    "id": "2d9566e831ea9d161472",
-    "title": "Balavoine, Ma Bataille L'Hommage Authentique",
-    "start": "2027-06-04T00:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/balavoine-ma-bataille/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "531d4475e8bd7379a265",
     "title": "Vite, un selfie ! Compagnie Lucamoros Peinture et chant, dès 8 ans",
     "start": "2027-06-05T16:00:00+02:00",
@@ -4002,17 +3529,6 @@
     "description": "",
     "url": "http://opera.saint-etienne.fr/otse/saison-26-27/spectacles//type-jeune_public/vite-un-selfie-/s-921/",
     "source": "Opéra Sainté"
-  },
-  {
-    "id": "fde0b3103e75adac1fc5",
-    "title": "Le Lac des Cygnes Ballet & Orchestre",
-    "start": "2027-06-05T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/le-lac-des-cygnes-2027/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "d67a3de04d8c71160fd1",
@@ -4037,17 +3553,6 @@
     "source": "Théâtre Le Verso"
   },
   {
-    "id": "ac21252886b680cab02d",
-    "title": "FREDERIC FRANCOIS",
-    "start": "2027-06-12T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/frederic-francois/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "ecea7ebb4bd1d92db8ba",
     "title": "TROTWOOD",
     "start": "2027-06-12T20:00:00+02:00",
@@ -4057,17 +3562,6 @@
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
-  },
-  {
-    "id": "0a937683d3eba296151d",
-    "title": "Le Chœur Du Sud",
-    "start": "2027-06-13T18:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/le-choeur-du-sud-2/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "3dc8d38a415d6ec497ed",
@@ -4127,17 +3621,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/gaga-fight-30",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "c5b7822c2d75e167067f",
-    "title": "VERT DE RIRE COMEDY CLUB !",
-    "start": "2027-06-17T21:00:00+02:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Humour",
-    "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
-    "source": "La Ricane"
   },
   {
     "id": "6359668fb73774acd9b8",
@@ -4222,39 +3705,6 @@
     "source": "Frequences Phnmn"
   },
   {
-    "id": "66556873ad31c9e6ed0d",
-    "title": "Vianney",
-    "start": "2027-09-30T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/vianney/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "246d4f29656865612686",
-    "title": "Vianney",
-    "start": "2027-10-01T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/vianney/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "acb54f6514a220fe7e2e",
-    "title": "Pierre-Emmanuel Barré & Aymeric Lompret Une Heure Trente - Tournée",
-    "start": "2027-10-02T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/pierre-emmanuel-barre-aymeric-lompret/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "612203d65925b83772c5",
     "title": "hugues lavigne",
     "start": "2027-10-02T20:30:00+02:00",
@@ -4264,83 +3714,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/hugues-lavigne-r6cmi",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "636e069b9d2d70aade49",
-    "title": "JOK’AIR LA DERNIÈRE ROCKSTAR TOUR",
-    "start": "2027-10-08T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/jokair/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "8d52d54564b2f1094075",
-    "title": "FOREVER 90’S THE RHYTHM OF THE NIGHT",
-    "start": "2027-10-09T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/forever-90s/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "df4f68badbd1e0c870f0",
-    "title": "PHILIPPE CAVERIVIERE TU CROIS QUE C’EST UNE BONNE IDÉE?",
-    "start": "2027-10-13T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/philippe-caveriviere/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "a46af857dedab25564b4",
-    "title": "One Night Of Queen The Wembley Show",
-    "start": "2027-10-15T20:30:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/one-night-of-queen-2026/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "14cc1675156537786d96",
-    "title": "Nino Arial Pas comme eux",
-    "start": "2027-10-16T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/nino-arial/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "fb9f6f80a9e4ae548af7",
-    "title": "BIGFLO & OLI Karma tour",
-    "start": "2027-10-29T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/bigflo-oli-2/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "2b1eb1e6f62a16bced44",
-    "title": "NINHO Quattro Tour",
-    "start": "2027-11-05T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/ninho-11-2027/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "a12acedd7da07506135b",
@@ -4354,39 +3727,6 @@
     "source": "La Comète"
   },
   {
-    "id": "32b5311c711d2a10ac5d",
-    "title": "Gael Faye",
-    "start": "2027-11-12T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/gael-faye/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "8be0fdeadc98536b0717",
-    "title": "Laurent Gerra se met à table !",
-    "start": "2027-11-17T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/laurent-gerra-2027/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "d4520255f04673007c54",
-    "title": "I GOTTA FEELING Saison 3 - La Tournée des Années 2000",
-    "start": "2027-11-20T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/i-gotta-feeling/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "3a6f7e6e0786a5181631",
     "title": "PATRICK CHANFRAY",
     "start": "2027-11-20T20:30:00+01:00",
@@ -4396,17 +3736,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/patrick-chanfray",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "2f26f083206df62b997a",
-    "title": "CLAUDIO CAPEO",
-    "start": "2027-11-25T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/claudio-capeo-2027/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "a4d7911ebd85e1be0a34",
@@ -4420,17 +3749,6 @@
     "source": "La Comète"
   },
   {
-    "id": "85ee1a41a29c51e75def",
-    "title": "Robot Rock Alive Daft Punk Tribute",
-    "start": "2027-11-26T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/robot-rock-alive/",
-    "source": "Zénith Sainté"
-  },
-  {
     "id": "53ba073698a43efabfea",
     "title": "NINA AZOULAI",
     "start": "2027-11-26T20:30:00+01:00",
@@ -4440,28 +3758,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/nina-azoulai",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "07fbf263393fd8a2840d",
-    "title": "HOSHI Bonjour Docteur Tour",
-    "start": "2027-11-27T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/hoshi-2027/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "a4da6e51c90fda4252cd",
-    "title": "YANNS Phénoménal Re-Tour",
-    "start": "2027-11-28T17:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/yanns/",
-    "source": "Zénith Sainté"
   },
   {
     "id": "2e554a7662cc6a271565",
@@ -4475,36 +3771,6 @@
     "source": "La Comète"
   },
   {
-    "id": "7d17be8b8ef1285913e2",
-    "title": "Patrick Fiori",
-    "start": "2027-12-16T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/patrick-fiori-2027/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "6653c2d05e70f8c927e7",
-    "title": "Entre deux rives",
-    "start": "2027-12-16T20:00:00+01:00",
-    "end": "2027-12-19T17:00:00+01:00",
-    "sessions": [
-      "2027-12-16T20:00:00+01:00",
-      "2027-12-17T20:00:00+01:00",
-      "2027-12-18T18:00:00+01:00",
-      "2027-12-19T17:00:00+01:00"
-    ],
-    "session_count": 4,
-    "venue": "La Comédie",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://www.lacomedie.fr/programmation/la-saison-26-27/atelier-ouvert-au-public/entre-deux-rives",
-    "source": "Comédie Sainté"
-  },
-  {
     "id": "54d72dab337b9e6dd41b",
     "title": "YANN GUILLARME",
     "start": "2027-12-16T20:00:00+01:00",
@@ -4514,104 +3780,5 @@
     "description": "",
     "url": "https://lacomete.saint-etienne.fr/evenements/yann-guillarme/",
     "source": "La Comète"
-  },
-  {
-    "id": "859eadcfdb6e6fa0bba9",
-    "title": "BERNARD LAVILLIERS TOUR 2027",
-    "start": "2027-12-17T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/bernard-lavilliers-2/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "5709e67a2b46c082f5dc",
-    "title": "FESTIVAL MONDIALE DE LA MAGIE Nouveau Spectacle",
-    "start": "2028-01-28T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/festival-mondiale-de-la-magie/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "c76bacf113ae7360abb2",
-    "title": "Dalida in Paradisco",
-    "start": "2028-02-12T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/dalida/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "b5a87f0881bd8fdc533a",
-    "title": "Dalida in Paradisco",
-    "start": "2028-02-13T15:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/dalida/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "a02bbecf5077837382a7",
-    "title": "Piaf ! Le Spectacle Hymne à la môme",
-    "start": "2028-02-27T17:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/piaf-le-spectacle/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "11fcec036e0fc2490460",
-    "title": "Infiniment Robin",
-    "start": "2028-03-11T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/infiniment-robin/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "3d5e31d171025b1612ba",
-    "title": "GOLDMEN BEST OF GOLDMAN",
-    "start": "2028-03-19T17:30:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/goldmen-2028/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "421a185d2c0f96634201",
-    "title": "Irish Celtic Heritage",
-    "start": "2028-03-25T20:00:00+01:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/irish-celtic/",
-    "source": "Zénith Sainté"
-  },
-  {
-    "id": "7d608cdad2f51310626d",
-    "title": "Ilyes Djadel Déjà",
-    "start": "2028-05-12T20:00:00+02:00",
-    "venue": "Zénith de Saint-Étienne",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://www.zenith-saint-etienne.fr/evenement/ilyes-djadel/",
-    "source": "Zénith Sainté"
   }
 ]
