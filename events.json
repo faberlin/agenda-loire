@@ -676,17 +676,6 @@
     "source": "Chok Théâtre"
   },
   {
-    "id": "6ada116b784bb5e5bf4f",
-    "title": "Jam Session",
-    "start": "2026-12-21T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jam-session-137/",
-    "source": "Le Solar"
-  },
-  {
     "id": "35a9dd6db68ca0f23c7c",
     "title": "En attendant les barbares",
     "start": "2026-12-22T14:30:00+01:00",
@@ -973,17 +962,6 @@
     "description": "",
     "url": "https://www.lestroisducs.fr/artiste/leandre",
     "source": "Les 3 Ducs"
-  },
-  {
-    "id": "ce3024e3c44bc96dc80b",
-    "title": "CRIMINEL ET (PRESQUE) CELEBRE",
-    "start": "2027-01-16T21:00:00+01:00",
-    "venue": "La Ricane",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "https://laricane.com/event/criminel-et-presque-celebre/",
-    "source": "La Ricane"
   },
   {
     "id": "6402c16981fd0e67c687",
@@ -2558,6 +2536,17 @@
     "source": "Théâtre Le Verso"
   },
   {
+    "id": "2dee910418e88ee1e55b",
+    "title": "SINGA COMEDY CLUB",
+    "start": "2027-03-10T20:30:00+01:00",
+    "venue": "Les 3 Ducs",
+    "city": "Saint-Étienne",
+    "category": "Humour",
+    "description": "",
+    "url": "https://www.lestroisducs.fr/artiste/singa-comedy-club",
+    "source": "Les 3 Ducs"
+  },
+  {
     "id": "e229293e2f2c7528513b",
     "title": "Dites-le donc avec des fleurs ! COMPAGNIE OSE UN STANDARD",
     "start": "2027-03-11T20:00:00+01:00",
@@ -3442,7 +3431,7 @@
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
+    "url": "https://laricane.com/event/vert-de-rire-comedy-club-8/",
     "source": "La Ricane"
   },
   {
@@ -3769,7 +3758,7 @@
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
+    "url": "https://laricane.com/event/vert-de-rire-comedy-club-12/",
     "source": "La Ricane"
   },
   {
@@ -4092,7 +4081,7 @@
     "city": "Saint-Étienne",
     "category": "Humour",
     "description": "",
-    "url": "https://laricane.com/event/vert-de-rire-comedy-club-11/",
+    "url": "https://laricane.com/event/vert-de-rire-comedy-club-12/",
     "source": "La Ricane"
   },
   {
