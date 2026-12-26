@@ -1,770 +1,5 @@
 [
   {
-    "id": "716321c8fa0cedca68f3",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T13:35:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b017240ad1960be41958",
-    "title": "Angry Birds : La grande envolée",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/angry-birds-la-grande-envolee-les-celebres-oiseaux-animes-ne-decollent-pas_cri-7047453.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "db0a950211c57df06c63",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6e36e6842a982ab11051",
-    "title": "Changer l'eau des fleurs",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/changer-l-eau-des-fleurs-jean-pierre-jeunet-trebuche-avec-ce-film-a-la-fois-mievre-et-sinistre_cri-7047247.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ecfcb27e6b827422016a",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7914ed34e9f3a962844d",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0ced873415f3ef635098",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "5ac9b9a9d3e739052c32",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a518d217c2d7825ea498",
-    "title": "Le Chat chapeauté",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T13:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/le-chat-chapeaute-un-dessin-anime-parfait-pour-reconcilier-les-petits-reveurs-et-les-grands-terre-a-terre_cri-7047248.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ee2e5cb4122380932623",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a3e02369e4f5ba38489d",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f0a4e5494a6249b2c000",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "1866baad57598d910a2c",
-    "title": "Rafadan Tayfa : Gordion",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/",
-    "source": "Télérama"
-  },
-  {
-    "id": "41889fb58fb1ad17c4a2",
-    "title": "Wildwood : La Prophétie de la forêt",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/wildwood-la-prophetie-de-la-foret-une-fabuleuse-odyssee-en-stop-motion-qui-nous-transporte_cri-7047253.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "60df037168f6984f94cf",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e13d73db73c3dbaf5e7c",
-    "title": "Changer l'eau des fleurs",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/changer-l-eau-des-fleurs-jean-pierre-jeunet-trebuche-avec-ce-film-a-la-fois-mievre-et-sinistre_cri-7047247.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "40a392ab79b33a0a5bfd",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "1babc43717ae23860d04",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T14:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "333973d94b7cd1295295",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T15:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0c131e922a62326fa432",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T15:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6df9184719b03f5c178d",
-    "title": "Dune : troisième partie",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T15:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "5c9d4594af68930c09d6",
-    "title": "I Play Rocky",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T15:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d70f3f8db8a5c438bffd",
-    "title": "Carmen, l'oiseau rebelle",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T15:20:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/carmen-l-oiseau-rebelle-une-relecture-bigarree-et-pleine-d-espoir-du-destin-de-l-heroine-de-bizet_cri-7047369.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "610001d610bc1c9b61ad",
-    "title": "La bola negra",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T15:20:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/la-bola-negra-une-fresque-queer-baroque-et-foisonnante-jusqu-au-trop-plein_cri-7047370.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f48714c05ada0f6a46cd",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T15:35:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "8cfe8fb0cc67bcc2b5c2",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T15:35:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "96c2b0063cd0fe1a72a1",
-    "title": "Angry Birds : La grande envolée",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T15:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/angry-birds-la-grande-envolee-les-celebres-oiseaux-animes-ne-decollent-pas_cri-7047453.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "38f38d3042acc89bb059",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T15:50:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "612d14efe93088a638ae",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T16:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "77cefe74870ff4533f1b",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "dff42320f908f3673150",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7474e8b5bc5779c49612",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e35133ef137e096c36c1",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T16:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "ec44d1ec1b21aa854f66",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "a3921b2dfb6c29b1f74a",
-    "title": "Claude",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/claude-andre-dussolier-en-garde-alternee-dans-un-tanguy-inverse_cri-7047105.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c58fe299f847745af6c8",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T16:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b42f4ee4cadf277391e6",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T16:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "7da3b1c2ab5061d7fbf5",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T17:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "25e80dffc10a4b4ca4c6",
-    "title": "Changer l'eau des fleurs",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T17:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/changer-l-eau-des-fleurs-jean-pierre-jeunet-trebuche-avec-ce-film-a-la-fois-mievre-et-sinistre_cri-7047247.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0d331adf61d126a00749",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T17:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "da076cc0378f3b696a69",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T17:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b178faf6a786eb50f794",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T17:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "e72d11000dc5cc608990",
-    "title": "Roma elastica",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T17:20:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/roma-elastica-un-film-crepusculaire-avec-marion-cotillard-rayonnante-et-dejantee_cri-7047461.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3f3761814fc48da93854",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T17:25:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3ff768ea7884c114b945",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T17:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "56247cf2ced7e98e4f9b",
-    "title": "Wildwood : La Prophétie de la forêt",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T17:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/wildwood-la-prophetie-de-la-foret-une-fabuleuse-odyssee-en-stop-motion-qui-nous-transporte_cri-7047253.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "da8a251f001325e613e9",
-    "title": "Angry Birds : La grande envolée",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T17:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/angry-birds-la-grande-envolee-les-celebres-oiseaux-animes-ne-decollent-pas_cri-7047453.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "08e16c0cd733091e204c",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "34d5b8008a42825ef1d6",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T18:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "0e63eff4f2fa6f166249",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "798c87ebc2452cd212a3",
-    "title": "Mariage au goût d'orange",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T18:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mariage-au-gout-d-orange-christophe-honore-signe-un-portrait-familial-virtuose-et-bouleversant_cri-7047252.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "304b4021af305b1c1a28",
-    "title": "Je vois des immeubles tomber comme la foudre",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T18:20:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/je-vois-des-immeubles-tomber-comme-la-foudre-une-dramedie-sociale-et-generationnelle-attachante_cri-7047367.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3c055453f49bb100d649",
-    "title": "Billie : à la croisée des mondes",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T18:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/billie-a-la-croisee-des-mondes-le-nouveau-disney-une-fable-sensible-100-feminine-sur-la-filiation_cri-7047001.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "2b0becd636af6c003081",
-    "title": "Claude",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T18:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/claude-andre-dussolier-en-garde-alternee-dans-un-tanguy-inverse_cri-7047105.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "458ca53411648256310a",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T18:45:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6e13d6f6d8e8618e130b",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T18:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "eb94c06a2363d95d3ced",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T18:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "208e73d942f991052b2c",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T19:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "022a5a326c4dc66cbbc4",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T19:05:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "08d2fbbfdfc01de3c6d7",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T19:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "237ff1f3a35fc845d60e",
-    "title": "Astérix : Le Royaume de Nubie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T19:20:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/asterix-le-royaume-de-nubie-un-episode-bien-ficele-aux-anachronismes-savoureux_cri-7047120.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f3ee5cbe4e52455eac67",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T19:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "c16f0401a65fdd732108",
-    "title": "Une famille de Singapour",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T19:30:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/une-famille-de-singapour-d-anthony-chen-attachante-chronique-d-une-recomposition-familiale_cri-7047462.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "62fc243c5a95c4a01563",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T19:45:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d7c871e108e56bbe91c7",
-    "title": "Changer l'eau des fleurs",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/changer-l-eau-des-fleurs-jean-pierre-jeunet-trebuche-avec-ce-film-a-la-fois-mievre-et-sinistre_cri-7047247.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "589193438facfc3a2814",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "9bf8fa85d2743692afc0",
-    "title": "Changer l'eau des fleurs",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T20:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/changer-l-eau-des-fleurs-jean-pierre-jeunet-trebuche-avec-ce-film-a-la-fois-mievre-et-sinistre_cri-7047247.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d0b4386d233d140796e2",
-    "title": "I Play Rocky",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T20:10:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "790661c88db07aa9409f",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T20:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b30a5ccfe6c0b81343a0",
-    "title": "Dune : troisième partie",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T20:15:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "5d322d45d8955cfb14ac",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "46bcf1570618d87cb5ba",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "af78cfda391e034c7bf3",
-    "title": "Scrooge",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T20:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avec-scrooge-johnny-depp-tente-de-s-offrir-une-redemption-enrobee-de-bons-sentiments_cri-7046822.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "f5b1ccf64550448a7f44",
-    "title": "La bola negra",
-    "cinema": "Méliès Jean-Jaurès",
-    "start": "2026-12-25T20:30:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/la-bola-negra-une-fresque-queer-baroque-et-foisonnante-jusqu-au-trop-plein_cri-7047370.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "3199e90db0fc7a6f28cd",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T20:45:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "2061de45876ac9b65606",
-    "title": "Avengers : Doomsday",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/avengers-doomsday-un-blockbuster-qui-croule-sous-son-propre-poids_cri-7047372.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6c8966f54fc6d4aa42db",
-    "title": "Dune : troisième partie",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:00:00+01:00",
-    "version": "VO",
-    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "8d7f256c3c4b730adb19",
-    "title": "Hunger Games : Lever de soleil sur la moisson",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/hunger-games-lever-de-soleil-sur-la-moisson-le-sixieme-volet-de-la-saga-taille-pour-le-succes_cri-7046893.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "86951cec534970ab4f83",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T21:05:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "6164702911fbba4d35a0",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "d50899e50e1a1c1a98a4",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Camion Rouge",
-    "start": "2026-12-25T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "eceb1dee0311b64a5544",
-    "title": "Jumanji : Bienvenue dans notre monde",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/jumanji-bienvenue-dans-notre-monde-un-divertissement-pepere-mais-efficace_cri-7047465.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "862c849f5141960854e8",
-    "title": "Paper Tiger",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:15:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/paper-tiger-james-gray-a-son-sommet-dans-ce-drame-familial-haletant_cri-7046997.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "b1e753a423ff1c7b2277",
-    "title": "I Play Rocky",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T21:30:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
-    "source": "Télérama"
-  },
-  {
-    "id": "4c62a41fd6a104d73ea7",
-    "title": "Mon beau-père, ma belle-fille et moi",
-    "cinema": "Mégarama Jean-Jaurès",
-    "start": "2026-12-25T22:00:00+01:00",
-    "version": "VF",
-    "url": "https://www.telerama.fr/cinema/mon-beau-pere-ma-belle-fille-et-moi-les-retrouvailles-un-peu-trop-sages-de-ben-stiller-et-robert-de-niro_cri-7046992.php",
-    "source": "Télérama"
-  },
-  {
     "id": "d6bdb65a9498d859d3cd",
     "title": "Dune : troisième partie",
     "cinema": "Mégarama Jean-Jaurès",
@@ -5352,6 +4587,150 @@
     "start": "2026-12-31T19:00:00+01:00",
     "version": "VO",
     "url": "https://www.telerama.fr/cinema/mysterious-skin-l-un-des-plus-beaux-films-de-gregg-araki-ressort-en-salles_cri-7047452.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "cdc21e82cba1084a4d3e",
+    "title": "Carmen, l'oiseau rebelle",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T15:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/carmen-l-oiseau-rebelle-une-relecture-bigarree-et-pleine-d-espoir-du-destin-de-l-heroine-de-bizet_cri-7047369.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "75293228e9e2084ac519",
+    "title": "I Play Rocky",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T15:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "e06440e11aa16e46787d",
+    "title": "Mariage au goût d'orange",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T15:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/cinema/mariage-au-gout-d-orange-christophe-honore-signe-un-portrait-familial-virtuose-et-bouleversant_cri-7047252.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "795d577b6a5577d3e6d0",
+    "title": "Dune : troisième partie",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T15:20:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "98008690b3dbf8386b19",
+    "title": "Cowboy Bebop le film",
+    "cinema": "Mégarama Camion Rouge",
+    "start": "2027-01-01T16:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/films/cowboy-bebop-le-film,48298.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "1e163eedc41a873fb0c3",
+    "title": "Les Coeurs affamés",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T17:00:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "cd8fd5038fb8325b1e96",
+    "title": "La bola negra",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T17:15:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/la-bola-negra-une-fresque-queer-baroque-et-foisonnante-jusqu-au-trop-plein_cri-7047370.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "99ed9b97a2ff5fedb8d3",
+    "title": "Une famille de Singapour",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T17:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/une-famille-de-singapour-d-anthony-chen-attachante-chronique-d-une-recomposition-familiale_cri-7047462.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "545cd05d6607d317e0e6",
+    "title": "Roma elastica",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T18:10:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/roma-elastica-un-film-crepusculaire-avec-marion-cotillard-rayonnante-et-dejantee_cri-7047461.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "114b65596c334d729ea6",
+    "title": "Blade Runner (version restaurée)",
+    "cinema": "Mégarama Camion Rouge",
+    "start": "2027-01-01T18:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/blade-runner_cri-7028726.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "951bcafef054d2b82da9",
+    "title": "Les filles d'Abraham",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T19:00:00+01:00",
+    "version": "VF",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "9855656a8feb8307e3ab",
+    "title": "Dune : troisième partie",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T20:15:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/dune-troisieme-partie-sombre-et-majestueux-un-epilogue-digne-des-volets-precedents_cri-7047368.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "9c37217f308a3005cf84",
+    "title": "You Can See Everything",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T20:15:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "fca1e71af87c7829837a",
+    "title": "I Play Rocky",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T20:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/cinema/i-play-rocky-la-plongee-emouvante-et-euphorisante-de-peter-farrelly-au-c-ur-du-mythe-rocky_cri-7047463.php",
+    "source": "Télérama"
+  },
+  {
+    "id": "8730646f6d9bd6caefc7",
+    "title": "Les Coeurs affamés",
+    "cinema": "Méliès Jean-Jaurès",
+    "start": "2027-01-01T20:50:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
+    "source": "Télérama"
+  },
+  {
+    "id": "3d1d9ec9e0931433c292",
+    "title": "Werwulf : La Bête Maudite",
+    "cinema": "Mégarama Jean-Jaurès",
+    "start": "2027-01-01T21:30:00+01:00",
+    "version": "VO",
+    "url": "https://www.telerama.fr/",
     "source": "Télérama"
   }
 ]
