@@ -737,28 +737,6 @@
     "source": "Théâtre de Poche des Brankignols"
   },
   {
-    "id": "08e41a52075fc3daeb5e",
-    "title": "Le secret de la lampe magique à Saint-Étienne",
-    "start": "2027-01-03T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a2ba0e-7902-7df6-a6a2-71797d4e420e",
-    "source": "Agenda Culturel"
-  },
-  {
-    "id": "f9ec60d2e40904e1c576",
-    "title": "Le Concert de Noël - Le Triomphe, Saint-Étienne",
-    "start": "2027-01-03T20:00:00+01:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a24224-dce0-790e-85eb-4b9454ef2e0e",
-    "source": "Agenda Culturel"
-  },
-  {
     "id": "1beca2570dfff1115b8f",
     "title": "4 Saisons dansées Compagnie Käfig - Concert de la Loge Mourad Merzouki - Julien Chauvin",
     "start": "2027-01-07T20:00:00+01:00",
@@ -1579,7 +1557,7 @@
     "city": "Saint-Étienne",
     "category": "Concerts",
     "description": "",
-    "url": "https://le-solar.fr/evenement/homelands-2/",
+    "url": "https://le-solar.fr/evenement/ninanda-quartet/",
     "source": "Le Solar"
   },
   {
@@ -1745,7 +1723,7 @@
     "city": "Saint-Étienne",
     "category": "Concerts",
     "description": "",
-    "url": "https://le-solar.fr/evenement/homelands-2-2/",
+    "url": "https://le-solar.fr/evenement/alfio-origlio-quartet-feat-stephane-belmondo/",
     "source": "Le Solar"
   },
   {
@@ -1846,6 +1824,17 @@
     "description": "",
     "url": "https://brankignols.wixsite.com/theatredepoche/spectacles-%C3%A0-venir",
     "source": "Théâtre de Poche des Brankignols"
+  },
+  {
+    "id": "e868272a5e52fe711697",
+    "title": "TREMPLIN JAZZ AU SOMMET",
+    "start": "2027-02-18T20:00:00+01:00",
+    "venue": "Le Solar",
+    "city": "Saint-Étienne",
+    "category": "Concerts",
+    "description": "",
+    "url": "https://le-solar.fr/evenement/tremplin-jazz-au-sommet-4/",
+    "source": "Le Solar"
   },
   {
     "id": "db2f7a60dd5749494ea2",
@@ -2044,17 +2033,6 @@
     "description": "",
     "url": "https://www.le-fil.com/evenement/baratin-2/",
     "source": "Le Fil"
-  },
-  {
-    "id": "40c46d06314708a74da9",
-    "title": "Jam Session",
-    "start": "2027-02-22T20:30:00+01:00",
-    "venue": "Le Solar",
-    "city": "Saint-Étienne",
-    "category": "Concerts",
-    "description": "",
-    "url": "https://le-solar.fr/evenement/jam-session-143/",
-    "source": "Le Solar"
   },
   {
     "id": "f9c19f859e528b73f51d",
@@ -3689,17 +3667,6 @@
     "description": "",
     "url": "https://www.zenith-saint-etienne.fr/evenement/balavoine-ma-bataille/",
     "source": "Zénith Sainté"
-  },
-  {
-    "id": "cd8f0e5602996d109ea9",
-    "title": "Gaga des Stéphanois à Saint-Étienne",
-    "start": "2027-06-04T20:00:00+02:00",
-    "venue": "Comédie Triomphe",
-    "city": "Saint-Étienne",
-    "category": "Théâtre",
-    "description": "",
-    "url": "/favori/garder?event=01a068de-b3db-75ed-a76e-fb62c10b240c",
-    "source": "Agenda Culturel"
   },
   {
     "id": "531d4475e8bd7379a265",
